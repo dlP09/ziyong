@@ -1,139 +1,154 @@
 
 # ==========================================
-# Foreign AI Services - Loon Rule Set
+# Foreign Popular AI - Loon Rule Set
 # ==========================================
 
-# OpenAI / ChatGPT
+# ---------- OpenAI / ChatGPT ----------
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 
-# Anthropic / Claude
+# ---------- Anthropic / Claude ----------
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claudeusercontent.com
 
-# Anthropic Official IP
-IP-CIDR,160.79.104.0/23,no-resolve
-IP-CIDR,153.61.224.0/22,no-resolve
-IP-CIDR6,2607:6bc0::/48,no-resolve
-
-# Google AI / Gemini
+# ---------- Google AI / Gemini ----------
 DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,labs.google
 
-# Microsoft Copilot
+# ---------- Microsoft Copilot ----------
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,copilot.com
-DOMAIN-SUFFIX,bing.com
-DOMAIN-SUFFIX,bingapis.com
+DOMAIN-SUFFIX,microsoftcopilot.com
 
-# Perplexity AI
+# ---------- Perplexity ----------
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
 
-# xAI / Grok
-DOMAIN-SUFFIX,x.ai
+# ---------- xAI / Grok ----------
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
 
-# Midjourney
-DOMAIN-SUFFIX,midjourney.com
-DOMAIN-SUFFIX,midjourney.net
+# ---------- Meta AI ----------
+DOMAIN-SUFFIX,meta.ai
 
-# Poe
+# ---------- Poe ----------
 DOMAIN-SUFFIX,poe.com
 
-# Character AI
-DOMAIN-SUFFIX,character.ai
-DOMAIN-SUFFIX,characterai.io
+# ---------- Mistral AI ----------
+DOMAIN-SUFFIX,mistral.ai
 
-# Hugging Face
+# ---------- Hugging Face ----------
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,huggingface.com
 DOMAIN-SUFFIX,hf.co
 
-# Mistral AI
-DOMAIN-SUFFIX,mistral.ai
+# ---------- OpenRouter ----------
+DOMAIN-SUFFIX,openrouter.ai
 
-# Cohere
-DOMAIN-SUFFIX,cohere.com
+# ---------- Midjourney ----------
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,midjourney.net
 
-# Stability AI
+# ---------- Adobe Firefly ----------
+DOMAIN,firefly.adobe.com
+
+# ---------- Stability AI ----------
 DOMAIN-SUFFIX,stability.ai
 
-# Runway AI
+# ---------- Leonardo AI ----------
+DOMAIN-SUFFIX,leonardo.ai
+
+# ---------- Ideogram ----------
+DOMAIN-SUFFIX,ideogram.ai
+
+# ---------- Runway ----------
 DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,runway.com
 
-# Leonardo AI
-DOMAIN-SUFFIX,leonardo.ai
+# ---------- Pika ----------
+DOMAIN-SUFFIX,pika.art
 
-# Ideogram AI
-DOMAIN-SUFFIX,ideogram.ai
+# ---------- Luma AI ----------
+DOMAIN-SUFFIX,luma.ai
 
-# Suno AI
+# ---------- Suno ----------
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,suno.ai
 
-# Udio AI
+# ---------- Udio ----------
 DOMAIN-SUFFIX,udio.com
 
-# ElevenLabs
+# ---------- ElevenLabs ----------
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabs.com
 
-# Gamma AI
-DOMAIN-SUFFIX,gamma.app
-
-# Cursor AI
+# ---------- AI Coding ----------
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
-
-# Windsurf AI
-DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,githubcopilot.com
 
-# Replit AI
+# ---------- Replit ----------
 DOMAIN-SUFFIX,replit.com
 
-# Phind AI
-DOMAIN-SUFFIX,phind.com
-
-# You.com AI
-DOMAIN-SUFFIX,you.com
-
-# Manus AI
-DOMAIN-SUFFIX,manus.im
-
-# Bolt AI
-DOMAIN-SUFFIX,bolt.new
-
-# Lovable AI
+# ---------- AI Development ----------
 DOMAIN-SUFFIX,lovable.dev
-
-# Vercel v0
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,v0.dev
 
-# Black Forest Labs
-DOMAIN-SUFFIX,bfl.ai
+# ---------- Manus ----------
+DOMAIN-SUFFIX,manus.im
 
-# Together AI
+# ---------- Gamma ----------
+DOMAIN-SUFFIX,gamma.app
+
+# ---------- You.com ----------
+DOMAIN-SUFFIX,you.com
+
+# ---------- Grammarly ----------
+DOMAIN-SUFFIX,grammarly.com
+
+# ---------- QuillBot ----------
+DOMAIN-SUFFIX,quillbot.com
+
+# ---------- Phind ----------
+DOMAIN-SUFFIX,phind.com
+
+# ---------- AI Model APIs ----------
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,together.ai
-
-# Fireworks AI
 DOMAIN-SUFFIX,fireworks.ai
-
-# Groq AI
 DOMAIN-SUFFIX,groq.com
-
-# Replicate AI
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
-
-# Cerebras AI
 DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,deepgram.com
+
+# ---------- AI Voice / Video ----------
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,synthesia.io
+DOMAIN-SUFFIX,murf.ai
+DOMAIN-SUFFIX,assemblyai.com
+
+# ---------- AI Image / Design ----------
+DOMAIN-SUFFIX,canva.com
+DOMAIN-SUFFIX,photoroom.com
+DOMAIN-SUFFIX,magnific.ai
+
+# ---------- AI Search / Research ----------
+DOMAIN-SUFFIX,consensus.app
+DOMAIN-SUFFIX,elicit.com
+DOMAIN-SUFFIX,scite.ai
+
+# ---------- IPv4 / IPv6 ----------
+# No verified dedicated universal AI IP ranges.
+# Use domain rules to avoid routing unrelated services.
