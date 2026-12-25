@@ -1,8 +1,7 @@
-# ==========================================
-# BiliBili
-# ==========================================
+# BiliBili Global Rule Set
+# Worldwide Bilibili websites and service endpoints
 
-# Main Site, Account & Short Links
+# Main sites, regional site and short links
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.tv
 DOMAIN-SUFFIX,b23.tv
@@ -12,7 +11,7 @@ DOMAIN-SUFFIX,biligame.com
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.cn
 
-# Web, Mobile & Core APIs
+# Account, web, mobile and API
 DOMAIN-SUFFIX,api.bilibili.com
 DOMAIN-SUFFIX,app.bilibili.com
 DOMAIN-SUFFIX,passport.bilibili.com
@@ -22,15 +21,16 @@ DOMAIN-SUFFIX,api.vc.bilibili.com
 DOMAIN-SUFFIX,grpc.biliapi.net
 DOMAIN-SUFFIX,grpc.biliapi.com
 
-# Video, Audio & Playback CDN
+# Video, audio, downloads and CDN
 DOMAIN-SUFFIX,upos-sz-mirrorcos.bilivideo.com
 DOMAIN-SUFFIX,upos-sz-mirrorali.bilivideo.com
 DOMAIN-SUFFIX,upos-sz-mirrorhw.bilivideo.com
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,hdslb.com
-DOMAIN-SUFFIX,akamaized.net
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.cn
 
-# Live, Danmaku & Interactive Services
+# Live, danmaku and interactive services
 DOMAIN-SUFFIX,live.bilibili.com
 DOMAIN-SUFFIX,live-play.bilibili.com
 DOMAIN-SUFFIX,api.live.bilibili.com
@@ -38,14 +38,12 @@ DOMAIN-SUFFIX,chat.bilibili.com
 DOMAIN-SUFFIX,danmaku.bilibili.com
 DOMAIN-SUFFIX,broadcast.chat.bilibili.com
 
-# Images, Static Assets & CDN
+# Images, static assets, creators and community
 DOMAIN-SUFFIX,biliimg.com
-
-# Creator, Space & Community
 DOMAIN-SUFFIX,space.bilibili.com
 DOMAIN-SUFFIX,member.bilibili.com
 DOMAIN-SUFFIX,creator.bilibili.com
 DOMAIN-SUFFIX,search.bilibili.com
 DOMAIN-SUFFIX,t.bilibili.com
 
-# No dedicated IP ranges added: shared CDN/PCDN/cloud ranges are excluded.
+# No dedicated global IP ranges added: shared CDN/PCDN/cloud ranges are excluded.
