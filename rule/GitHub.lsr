@@ -1,8 +1,7 @@
+# GitHub Global Rule Set
+# Official GitHub services, worldwide endpoints and content delivery
 
-# NAME: GitHub
-# GitHub Full Rules
-
-# ===== GitHub Main =====
+# Core websites and regional-independent services
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,github.dev
@@ -12,8 +11,6 @@ DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,githubpreview.dev
-
-# ===== GitHub Services =====
 DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,githubstatus.com
@@ -24,58 +21,25 @@ DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,opensource.guide
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,git.io
-DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,dependabot.com
 
-# ===== GitHub CDN & Download =====
-DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
-DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
-DOMAIN-SUFFIX,rawgit.com
-DOMAIN-SUFFIX,rawgithub.com
+# Git transport, raw files, releases, assets and downloads
+DOMAIN,codeload.github.com
+DOMAIN,raw.githubusercontent.com
+DOMAIN,objects.githubusercontent.com
+DOMAIN,github-releases.githubusercontent.com
+DOMAIN,release-assets.githubusercontent.com
+DOMAIN,media.githubusercontent.com
+DOMAIN,avatars.githubusercontent.com
+DOMAIN,user-images.githubusercontent.com
+DOMAIN,desktop.githubusercontent.com
+DOMAIN,github-cloud.s3.amazonaws.com
 
-# ===== GitHub Packages =====
+# Packages and container registry
 DOMAIN-SUFFIX,ghcr.io
+DOMAIN,npm.pkg.github.com
+DOMAIN,maven.pkg.github.com
+DOMAIN,nuget.pkg.github.com
+DOMAIN,rubygems.pkg.github.com
 
-# ===== Keyword =====
-DOMAIN-KEYWORD,github
-
-# GitHub Full Rules
-
-# ===== GitHub Main =====
-DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,github.dev
-DOMAIN-SUFFIX,github.app
-DOMAIN-SUFFIX,githubapp.com
-DOMAIN-SUFFIX,githubassets.com
-DOMAIN-SUFFIX,githubusercontent.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,githubpreview.dev
-
-# ===== GitHub Services =====
-DOMAIN-SUFFIX,github.blog
-DOMAIN-SUFFIX,github.community
-DOMAIN-SUFFIX,githubstatus.com
-DOMAIN-SUFFIX,githubuniverse.com
-DOMAIN-SUFFIX,githubnext.com
-DOMAIN-SUFFIX,githubhackathon.com
-DOMAIN-SUFFIX,myoctocat.com
-DOMAIN-SUFFIX,opensource.guide
-DOMAIN-SUFFIX,repo.new
-DOMAIN-SUFFIX,git.io
-DOMAIN-SUFFIX,atom.io
-DOMAIN-SUFFIX,dependabot.com
-
-# ===== GitHub CDN & Download =====
-DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
-DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
-DOMAIN-SUFFIX,rawgit.com
-DOMAIN-SUFFIX,rawgithub.com
-
-# ===== GitHub Packages =====
-DOMAIN-SUFFIX,ghcr.io
-
-# ===== Keyword =====
-DOMAIN-KEYWORD,github
+# No static IP list: use the live GitHub Meta API ranges in scheduled maintenance.
