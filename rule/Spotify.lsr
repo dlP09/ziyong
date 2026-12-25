@@ -1,0 +1,60 @@
+# Spotify
+# Official Domains
+DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,spotifycdn.com
+DOMAIN-SUFFIX,spotifycdn.net
+DOMAIN-SUFFIX,scdn.co
+DOMAIN-SUFFIX,pscdn.co
+DOMAIN-SUFFIX,spoti.fi
+DOMAIN-SUFFIX,spotify.link
+DOMAIN-SUFFIX,spotify.design
+DOMAIN-SUFFIX,spotify-everywhere.com
+DOMAIN-SUFFIX,spotifycharts.com
+DOMAIN-SUFFIX,spotifycodes.com
+DOMAIN-SUFFIX,spotifyforbrands.com
+DOMAIN-SUFFIX,spotifyforvendors.com
+DOMAIN-SUFFIX,spotifyjobs.com
+DOMAIN-SUFFIX,tospotify.com
+DOMAIN-SUFFIX,byspotify.com
+DOMAIN-SUFFIX,lifeatspotify.com
+
+# Audio Streaming
+DOMAIN,audio-ak-spotify-com.akamaized.net
+DOMAIN,audio4-ak-spotify-com.akamaized.net
+DOMAIN,heads-ak-spotify-com.akamaized.net
+DOMAIN,heads4-ak-spotify-com.akamaized.net
+
+# CDN
+DOMAIN,spotify.map.fastly.net
+DOMAIN,spotify.map.fastlylb.net
+DOMAIN-SUFFIX,spotify.com.edgesuite.net
+
+# API and Services
+DOMAIN,api.spotify.com
+DOMAIN,accounts.spotify.com
+DOMAIN,login5.spotify.com
+DOMAIN,spclient.wg.spotify.com
+DOMAIN,guc-spclient.spotify.com
+DOMAIN,gew-spclient.spotify.com
+DOMAIN,apresolve.spotify.com
+DOMAIN,clienttoken.spotify.com
+DOMAIN,keymaster.spotify.com
+DOMAIN,gew1-spclient.spotify.com
+DOMAIN,gew4-spclient.spotify.com
+
+# Images and Media
+DOMAIN,adstudio-assets.scdn.co
+DOMAIN,tv.scdn.co
+DOMAIN,open.spotifycdn.com
+DOMAIN,web-sdk-assets.spotifycdn.com
+DOMAIN,developer-assets.spotifycdn.com
+
+# Other Services
+DOMAIN,adeventtracker.spotify.com
+DOMAIN,bloodhound.spotify.com
+DOMAIN,cdn-spotify-experiments.conductrics.com
+
+# IP-CIDR
+IP-CIDR,151.101.156.0/22,no-resolve
+IP-CIDR,151.101.196.0/22,no-resolve
+IP-CIDR,146.75.112.0/22,no-resolve
