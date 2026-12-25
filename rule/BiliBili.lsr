@@ -27,8 +27,6 @@ DOMAIN-SUFFIX,upos-sz-mirrorali.bilivideo.com
 DOMAIN-SUFFIX,upos-sz-mirrorhw.bilivideo.com
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,hdslb.com
-DOMAIN-SUFFIX,bilivideo.com
-DOMAIN-SUFFIX,bilivideo.cn
 
 # Live, danmaku and interactive services
 DOMAIN-SUFFIX,live.bilibili.com
