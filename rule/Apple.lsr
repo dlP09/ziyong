@@ -1,9 +1,7 @@
-# ==========================================
 # Apple Global Rule Set
-# Worldwide Apple services, regions and CDNs
-# ==========================================
+# Worldwide Apple services and regional storefronts
 
-# Global Apple Websites & Regional Domains
+# Global and regional websites
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.co
@@ -62,40 +60,31 @@ DOMAIN-SUFFIX,apple.com.hn
 DOMAIN-SUFFIX,apple.com.ni
 DOMAIN-SUFFIX,apple.com.cr
 
-# Apple Account, Login & Identity
+# Apple Account and authentication
 DOMAIN-SUFFIX,appleid.apple.com
 DOMAIN-SUFFIX,appleid.cdn-apple.com
 DOMAIN-SUFFIX,idmsa.apple.com
 DOMAIN-SUFFIX,gsa.apple.com
 DOMAIN-SUFFIX,account.apple.com
 DOMAIN-SUFFIX,identity.apple.com
-DOMAIN-SUFFIX,signin.apple.com
 
-# iCloud, Sync, Drive, Photos & CloudKit
+# iCloud, CloudKit, sync and photos
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud-sandbox.com
 DOMAIN-SUFFIX,icloud.com.cn
-DOMAIN-SUFFIX,icloud.apple.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mac.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-livephotoskit.com
-DOMAIN-SUFFIX,apzones.com
-DOMAIN-SUFFIX,gc.apple.com
-DOMAIN-SUFFIX,iwork.apple.com
 DOMAIN-SUFFIX,ckdatabase.icloud.com
 DOMAIN-SUFFIX,ckdevice.icloud.com
 DOMAIN-SUFFIX,statici.icloud.com
-DOMAIN-SUFFIX,ws-ee-maidsvc.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask-api.icloud.com
-DOMAIN-SUFFIX,probe.icloud.com
-DOMAIN-SUFFIX,pong.icloud.com
-DOMAIN-SUFFIX,metrics.icloud.com
 
-# App Store, Apps, Books, Music, TV, Podcasts & Arcade
+# App Store, iTunes, Music, TV, Podcasts, Books and Arcade
 DOMAIN-SUFFIX,apps.apple.com
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,itunes.com
@@ -108,16 +97,11 @@ DOMAIN-SUFFIX,podcasts.apple.com
 DOMAIN-SUFFIX,books.apple.com
 DOMAIN-SUFFIX,fitness.apple.com
 DOMAIN-SUFFIX,arcade.apple.com
-DOMAIN-SUFFIX,ppq.apple.com
 
-# Device Setup, Activation, Restore & Updates
+# Activation, device management, updates and support
 DOMAIN-SUFFIX,albert.apple.com
 DOMAIN-SUFFIX,captive.apple.com
 DOMAIN-SUFFIX,gs.apple.com
-DOMAIN-SUFFIX,humb.apple.com
-DOMAIN-SUFFIX,static.ips.apple.com
-DOMAIN-SUFFIX,sq-device.apple.com
-DOMAIN-SUFFIX,tbsc.apple.com
 DOMAIN-SUFFIX,gdmf.apple.com
 DOMAIN-SUFFIX,mesu.apple.com
 DOMAIN-SUFFIX,swscan.apple.com
@@ -129,58 +113,32 @@ DOMAIN-SUFFIX,iprofiles.apple.com
 DOMAIN-SUFFIX,ocsp.apple.com
 DOMAIN-SUFFIX,crl.apple.com
 DOMAIN-SUFFIX,deviceservices-external.apple.com
-DOMAIN-SUFFIX,iphonesubmissions.apple.com
-DOMAIN-SUFFIX,time.apple.com
-DOMAIN-SUFFIX,time-ios.apple.com
-DOMAIN-SUFFIX,time-macos.apple.com
+DOMAIN-SUFFIX,support.apple.com
+DOMAIN-SUFFIX,developer.apple.com
+DOMAIN-SUFFIX,developer.apple.com.cn
 
-# Push Notifications, iMessage, FaceTime & RCS
+# Push, iMessage and FaceTime
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,ess.apple.com
 DOMAIN-SUFFIX,imessage.apple.com
 DOMAIN-SUFFIX,facetime.apple.com
-DOMAIN-SUFFIX,apple-native-relay.apple.com
-DOMAIN-SUFFIX,networking.apple
-DOMAIN-SUFFIX,safebrowsing.apple
 
-# Siri, Spotlight, Search & Apple Intelligence
-DOMAIN-SUFFIX,guzzoni.apple.com
-DOMAIN-SUFFIX,smoot.apple.com
-DOMAIN-SUFFIX,apple-relay.apple.com
-DOMAIN-SUFFIX,apple-relay.cloudflare.com
-DOMAIN-SUFFIX,apple-relay.fastly-edge.com
-DOMAIN-SUFFIX,cp4.cloudflare.com
-
-# Maps, Location & Navigation
+# Maps, Siri, search and Apple Intelligence endpoints
 DOMAIN-SUFFIX,maps.apple.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,cdn.apple-mapkit.com
 DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
 
-# Apple Business, School & Developer Services
+# Business, education, static assets and CDN
 DOMAIN-SUFFIX,business.apple.com
 DOMAIN-SUFFIX,school.apple.com
-DOMAIN-SUFFIX,api.ent.apple.com
-DOMAIN-SUFFIX,api.edu.apple.com
-DOMAIN-SUFFIX,api-business.apple.com
-DOMAIN-SUFFIX,api-school.apple.com
-DOMAIN-SUFFIX,developer.apple.com
-DOMAIN-SUFFIX,developer.apple.com.cn
-DOMAIN-SUFFIX,app-site-association.cdn-apple.com
-DOMAIN-SUFFIX,app-site-association.networking.apple
-DOMAIN-SUFFIX,vertexsmb.com
-DOMAIN-SUFFIX,appleschoolcontent.com
-
-# Apple Static Assets, CDN & DNS
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple.news
 
-# Apple IPv4 Networks
+# Apple IPv4 network (broad Apple allocation; includes multiple Apple services)
 IP-CIDR,17.0.0.0/8,no-resolve
 
-# Apple APNs IPv6 Networks (Apple-published)
-IP-CIDR6,2620:149:a44::/48,no-resolve
-IP-CIDR6,2403:300:a42::/48,no-resolve
-IP-CIDR6,2403:300:a51::/48,no-resolve
-IP-CIDR6,2a01:b740:a42::/48,no-resolve
+# APNs IPv6 prefixes require ongoing validation; no unsupported ranges included.
