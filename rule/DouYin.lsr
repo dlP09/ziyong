@@ -11,38 +11,25 @@ DOMAIN-SUFFIX,douyinvideo.net
 DOMAIN-SUFFIX,iesdouyin.com
 DOMAIN-SUFFIX,iesdouyin.net
 DOMAIN-SUFFIX,douyinlive.com
-DOMAIN-SUFFIX,douyin.cn
-DOMAIN-SUFFIX,v.douyin.com
 
-# Account, Login & Core APIs
-DOMAIN-SUFFIX, snssdk.com
+# Account, Login & Core Services
+DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,amemv.com
-DOMAIN-SUFFIX,byteoversea.com
-DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,bytedance.com
-DOMAIN-SUFFIX,bytedns.net
 DOMAIN-SUFFIX,bytedance.net
+DOMAIN-SUFFIX,bytedns.net
+DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,ixigua.com
 
 # Video, Image, Live & CDN
 DOMAIN-SUFFIX,douyincdn.com
-DOMAIN-SUFFIX,douyinstatic.com
-DOMAIN-SUFFIX,douyinpic.com
-DOMAIN-SUFFIX,douyinvod.com
-DOMAIN-SUFFIX,douyinvideo.net
 DOMAIN-SUFFIX,bytecdn.cn
 DOMAIN-SUFFIX,bytecdn.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,ibytedtos.com
-DOMAIN-SUFFIX,ibytedtos.com
-DOMAIN-SUFFIX,lf-cdn-tos.bytescm.com
-DOMAIN-SUFFIX,lf1-cdn-tos.bytescm.com
-DOMAIN-SUFFIX,lf3-cdn-tos.bytescm.com
-DOMAIN-SUFFIX,lf6-cdn-tos.bytescm.com
-DOMAIN-SUFFIX,lf9-cdn-tos.bytescm.com
+DOMAIN-SUFFIX,bytescm.com
 
 # Douyin Mini Programs & Related Services
-DOMAIN-SUFFIX,developer.open-douyin.com
 DOMAIN-SUFFIX,open.douyin.com
 DOMAIN-SUFFIX,life.douyin.com
 DOMAIN-SUFFIX,live.douyin.com
