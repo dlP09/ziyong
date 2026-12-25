@@ -1,0 +1,85 @@
+# ==========================================
+# Apple
+# ==========================================
+
+# Apple Main & Services
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,apple.co.uk
+DOMAIN-SUFFIX,apple.eu
+DOMAIN-SUFFIX,appleid.apple.com
+DOMAIN-SUFFIX,appleid.cdn-apple.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud-sandbox.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
+
+# Apple Account & Authentication
+DOMAIN-SUFFIX,idmsa.apple.com
+DOMAIN-SUFFIX,gsa.apple.com
+DOMAIN-SUFFIX,account.apple.com
+DOMAIN-SUFFIX, setup.icloud.com
+DOMAIN-SUFFIX,appleid.apple.com
+
+# iCloud & CloudKit
+DOMAIN-SUFFIX,ckdatabase.icloud.com
+DOMAIN-SUFFIX,ckdevice.icloud.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud-photo-sharing.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+
+# App Store, iTunes & Media
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX, aod.itunes.apple.com
+DOMAIN-SUFFIX,music.apple.com
+DOMAIN-SUFFIX,tv.apple.com
+DOMAIN-SUFFIX,podcasts.apple.com
+DOMAIN-SUFFIX,books.apple.com
+DOMAIN-SUFFIX,fitness.apple.com
+DOMAIN-SUFFIX, arcade.apple.com
+
+# Device Activation, Updates & Support
+DOMAIN-SUFFIX,albert.apple.com
+DOMAIN-SUFFIX,gs.apple.com
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN-SUFFIX,mesu.apple.com
+DOMAIN-SUFFIX,swscan.apple.com
+DOMAIN-SUFFIX,swquery.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
+DOMAIN-SUFFIX,configuration.apple.com
+DOMAIN-SUFFIX,iprofiles.apple.com
+DOMAIN-SUFFIX,ocsp.apple.com
+DOMAIN-SUFFIX,crl.apple.com
+DOMAIN-SUFFIX,support.apple.com
+DOMAIN-SUFFIX,apple.com
+
+# Push Notifications & Messaging
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,ess.apple.com
+DOMAIN-SUFFIX,identity.apple.com
+DOMAIN-SUFFIX,imessage.apple.com
+DOMAIN-SUFFIX,facetime.apple.com
+
+# Maps & Location
+DOMAIN-SUFFIX,maps.apple.com
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,cdn.apple-mapkit.com
+
+# Static, API & Content Delivery
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,applemagazine.com
+
+# Apple IPv4
+IP-CIDR,17.0.0.0/8,no-resolve
