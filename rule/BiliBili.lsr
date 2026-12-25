@@ -1,0 +1,59 @@
+# ==========================================
+# BiliBili
+# ==========================================
+
+# Main Site, Account & Short Links
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.cn
+
+# Web, Mobile & Core APIs
+DOMAIN-SUFFIX,api.bilibili.com
+DOMAIN-SUFFIX,app.bilibili.com
+DOMAIN-SUFFIX,passport.bilibili.com
+DOMAIN-SUFFIX,account.bilibili.com
+DOMAIN-SUFFIX,interface.bilibili.com
+DOMAIN-SUFFIX,api.vc.bilibili.com
+DOMAIN-SUFFIX,grpc.biliapi.net
+DOMAIN-SUFFIX,grpc.biliapi.com
+
+# Video, Audio & Playback
+DOMAIN-SUFFIX,upos-sz-mirrorcos.bilivideo.com
+DOMAIN-SUFFIX,upos-sz-mirrorali.bilivideo.com
+DOMAIN-SUFFIX,upos-sz-mirrorhw.bilivideo.com
+DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,upos-sz-mirrorali.bilivideo.com
+DOMAIN-SUFFIX, bilivideo.com
+DOMAIN-SUFFIX, bilivideo.cn
+DOMAIN-SUFFIX, hdslb.com
+DOMAIN-SUFFIX, akamaized.net
+
+# Live, Danmaku & Interactive Services
+DOMAIN-SUFFIX,live.bilibili.com
+DOMAIN-SUFFIX,live-play.bilibili.com
+DOMAIN-SUFFIX,api.live.bilibili.com
+DOMAIN-SUFFIX,chat.bilibili.com
+DOMAIN-SUFFIX,danmaku.bilibili.com
+DOMAIN-SUFFIX, broadcast.chat.bilibili.com
+
+# Images, Static Assets & CDN
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,biliimg.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,upos-sz-mirrorcos.bilivideo.com
+DOMAIN-SUFFIX,upos-sz-mirrorali.bilivideo.com
+
+# Creator, Space & Community
+DOMAIN-SUFFIX,space.bilibili.com
+DOMAIN-SUFFIX,member.bilibili.com
+DOMAIN-SUFFIX,creator.bilibili.com
+DOMAIN-SUFFIX,search.bilibili.com
+DOMAIN-SUFFIX,t.bilibili.com
+
+# No dedicated IP ranges added: shared CDN/PCDN/cloud ranges are excluded.
