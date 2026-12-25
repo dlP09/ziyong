@@ -22,13 +22,11 @@ DOMAIN-SUFFIX,one.dash.cloudflare.com
 # Cloudflare DNS
 DOMAIN-SUFFIX,1.1.1.1
 DOMAIN-SUFFIX,one.one.one.one
-DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,dns.cloudflare.com
 
 # Cloudflare WARP
 DOMAIN-SUFFIX,warp.plus
 DOMAIN-SUFFIX,warp.dev
-DOMAIN-SUFFIX,cloudflareclient.com
 
 # Cloudflare Workers & Pages
 DOMAIN-SUFFIX,workers.dev
@@ -41,7 +39,6 @@ DOMAIN-SUFFIX,r2.cloudflarestorage.com
 DOMAIN-SUFFIX,cloudflarestorage.com
 
 # Cloudflare Stream & Images
-DOMAIN-SUFFIX,cloudflarestream.com
 DOMAIN-SUFFIX,videodelivery.net
 DOMAIN-SUFFIX,imagedelivery.net
 
