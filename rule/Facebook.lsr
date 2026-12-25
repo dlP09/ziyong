@@ -1,9 +1,10 @@
 # Facebook Global Rule Set
 # Facebook website, account, API, app services, media and first-party CDN domains.
-# IP ranges: currently observed/registered Meta AS32934 (Facebook network).
+# IP ranges: registered aggregate snapshot for Meta AS32934, not the complete live BGP prefix set.
 # AS32934 is shared across Meta services; these prefixes may also carry Messenger,
 # Instagram or WhatsApp traffic. They are not Facebook-exclusive.
-# IP data reference checked: 2026-12-25. Recheck current BGP/RIR data regularly.
+# IP data reference checked: 2026-12-25 (RIR/ASN aggregate listing). Live BGP announces more-specific prefixes;
+# refresh from route collectors for exhaustive routing coverage. Recheck current BGP/RIR data regularly.
 
 # Core Facebook domains
 DOMAIN-SUFFIX,facebook.com
