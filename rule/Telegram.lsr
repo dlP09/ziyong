@@ -25,7 +25,6 @@ DOMAIN-SUFFIX,updates.telegram.org
 DOMAIN-SUFFIX,macupdates.telegram.org
 
 # Media delivery
-DOMAIN-SUFFIX,telesco.pe
 
 # Telegram-associated web services
 DOMAIN-SUFFIX,stel.com
