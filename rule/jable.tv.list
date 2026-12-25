@@ -1,6 +1,18 @@
-# NAME: Jable
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
-DOMAIN,assets-cdn.jable.tv
-DOMAIN-SUFFIX,mushroomtrack.com
+Jable
+
 DOMAIN-SUFFIX,jable.tv
+DOMAIN-SUFFIX,cdnlab.live
+DOMAIN-SUFFIX,mushroomtrack.com
+
+DOMAIN-SUFFIX,assets.jable.tv
+DOMAIN-SUFFIX,en.jable.tv
+DOMAIN-SUFFIX,jp.jable.tv
+DOMAIN-SUFFIX,assets.jable.ery.cc
+DOMAIN-SUFFIX,jable.ery.cc
+DOMAIN-SUFFIX,jable.site
+DOMAIN-SUFFIX,assets.jable.site
+DOMAIN-SUFFIX,fs1.app
+DOMAIN-SUFFIX,en.fs1.app
+DOMAIN-SUFFIX,jp.fs1.app
+DOMAIN-SUFFIX,assets.fs1.app
+DOMAIN-SUFFIX,assets.0505l.com
