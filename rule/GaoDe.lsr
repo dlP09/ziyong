@@ -1,0 +1,37 @@
+# ==========================================
+# GaoDe / AutoNavi
+# ==========================================
+
+# Official Domains
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
+DOMAIN-SUFFIX,gaode.com
+DOMAIN-SUFFIX,gaode.cn
+DOMAIN-SUFFIX,amapauto.com
+
+# Maps, Navigation & Location
+DOMAIN-SUFFIX,restapi.amap.com
+DOMAIN-SUFFIX,webapi.amap.com
+DOMAIN-SUFFIX,ditu.amap.com
+DOMAIN-SUFFIX,maps.amap.com
+DOMAIN-SUFFIX,uri.amap.com
+DOMAIN-SUFFIX,lbs.amap.com
+DOMAIN-SUFFIX,location.amap.com
+DOMAIN-SUFFIX,ts.amap.com
+DOMAIN-SUFFIX,vector.amap.com
+DOMAIN-SUFFIX,webrd.amap.com
+DOMAIN-SUFFIX,webst.amap.com
+DOMAIN-SUFFIX,storeis.amap.com
+DOMAIN-SUFFIX,sv.map.baidu.com
+
+# Open Platform & SDK/API
+DOMAIN-SUFFIX,developer.amap.com
+DOMAIN-SUFFIX,console.amap.com
+DOMAIN-SUFFIX,api.amap.com
+DOMAIN-SUFFIX,restapi.amap.com
+DOMAIN-SUFFIX,apilocate.amap.com
+
+# Static Resources & Map Tiles
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
+DOMAIN-SUFFIX,amapauto.com
