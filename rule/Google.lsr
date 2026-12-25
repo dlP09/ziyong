@@ -1,0 +1,207 @@
+# ==========================================
+# Google Main
+# ==========================================
+
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googlehosted.com
+DOMAIN-SUFFIX,googlezip.net
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,google.org
+
+# ==========================================
+# Google Search
+# ==========================================
+
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.ca
+DOMAIN-SUFFIX,google.com.au
+DOMAIN-SUFFIX,google.de
+DOMAIN-SUFFIX,google.fr
+DOMAIN-SUFFIX,google.co.jp
+DOMAIN-SUFFIX,google.co.kr
+DOMAIN-SUFFIX,google.co.in
+DOMAIN-SUFFIX,google.com.sg
+DOMAIN-SUFFIX,google.com.tw
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,googleusercontent.cn
+
+# ==========================================
+# Google Account
+# ==========================================
+
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,googleaccount.com
+DOMAIN-SUFFIX,oauth2.googleapis.com
+DOMAIN-SUFFIX,openidconnect.googleapis.com
+DOMAIN-SUFFIX,ogs.google.com
+DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,clients.google.com
+DOMAIN-SUFFIX,clients1.google.com
+DOMAIN-SUFFIX,clients2.google.com
+DOMAIN-SUFFIX,clients3.google.com
+DOMAIN-SUFFIX,clients4.google.com
+DOMAIN-SUFFIX,clients5.google.com
+DOMAIN-SUFFIX,clients6.google.com
+
+# ==========================================
+# Gmail
+# ==========================================
+
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,mail.google.com
+
+# ==========================================
+# Google Drive & Workspace
+# ==========================================
+
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN-SUFFIX,drive.usercontent.google.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,docs.google.com
+DOMAIN-SUFFIX,sheets.google.com
+DOMAIN-SUFFIX,slides.google.com
+DOMAIN-SUFFIX,forms.google.com
+DOMAIN-SUFFIX,sites.google.com
+DOMAIN-SUFFIX,script.google.com
+DOMAIN-SUFFIX,keep.google.com
+DOMAIN-SUFFIX,takeout.google.com
+DOMAIN-SUFFIX,workspace.google.com
+
+# ==========================================
+# Google Photos
+# ==========================================
+
+DOMAIN-SUFFIX,photos.google.com
+DOMAIN-SUFFIX,photos.googleusercontent.com
+DOMAIN-SUFFIX,ggpht.com
+
+# ==========================================
+# Google Play & Android
+# ==========================================
+
+DOMAIN-SUFFIX,play.google.com
+DOMAIN-SUFFIX,play.googleapis.com
+DOMAIN-SUFFIX,googleplay.com
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,android.clients.google.com
+DOMAIN-SUFFIX,android.googleapis.com
+DOMAIN-SUFFIX,dl.google.com
+DOMAIN-SUFFIX,update.googleapis.com
+DOMAIN-SUFFIX,connectivitycheck.gstatic.com
+
+# ==========================================
+# Google Maps
+# ==========================================
+
+DOMAIN-SUFFIX,maps.google.com
+DOMAIN-SUFFIX,maps.googleapis.com
+DOMAIN-SUFFIX,maps.gstatic.com
+DOMAIN-SUFFIX,mapsresources-pa.googleapis.com
+DOMAIN-SUFFIX,googlemaps.com
+DOMAIN-SUFFIX,kh.google.com
+DOMAIN-SUFFIX,khm.google.com
+DOMAIN-SUFFIX,streetviewpixels-pa.googleapis.com
+
+# ==========================================
+# Google Translate
+# ==========================================
+
+DOMAIN-SUFFIX,translate.google.com
+DOMAIN-SUFFIX,translate.googleapis.com
+
+# ==========================================
+# Google Cloud & Firebase
+# ==========================================
+
+DOMAIN-SUFFIX,cloud.google.com
+DOMAIN-SUFFIX,googlecloud.com
+DOMAIN-SUFFIX,firebase.google.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,firebasedatabase.app
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,run.app
+DOMAIN-SUFFIX,storage.googleapis.com
+
+# ==========================================
+# Google Fonts & Static
+# ==========================================
+
+DOMAIN-SUFFIX,fonts.googleapis.com
+DOMAIN-SUFFIX,fonts.gstatic.com
+DOMAIN-SUFFIX,ajax.googleapis.com
+DOMAIN-SUFFIX,ssl.gstatic.com
+DOMAIN-SUFFIX,encrypted-tbn0.gstatic.com
+DOMAIN-SUFFIX,encrypted-tbn1.gstatic.com
+DOMAIN-SUFFIX,encrypted-tbn2.gstatic.com
+DOMAIN-SUFFIX,encrypted-tbn3.gstatic.com
+
+# ==========================================
+# Google Analytics & Advertising
+# ==========================================
+
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,doubleclick.net
+
+# ==========================================
+# Google Security
+# ==========================================
+
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,safebrowsing.googleapis.com
+DOMAIN-SUFFIX,csp.withgoogle.com
+
+# ==========================================
+# Google News & Information
+# ==========================================
+
+DOMAIN-SUFFIX,news.google.com
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,blog.google
+DOMAIN-SUFFIX,groups.google.com
+DOMAIN-SUFFIX,scholar.google.com
+DOMAIN-SUFFIX,patents.google.com
+
+# ==========================================
+# Google Communication
+# ==========================================
+
+DOMAIN-SUFFIX,meet.google.com
+DOMAIN-SUFFIX,chat.google.com
+DOMAIN-SUFFIX,calendar.google.com
+DOMAIN-SUFFIX,classroom.google.com
+DOMAIN-SUFFIX,contacts.google.com
+
+# ==========================================
+# Google Chrome & Developers
+# ==========================================
+
+DOMAIN-SUFFIX,chrome.google.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,googlechromelabs.com
+DOMAIN-SUFFIX,developers.google.com
+DOMAIN-SUFFIX,console.cloud.google.com
+DOMAIN-SUFFIX,search.google.com
+DOMAIN-SUFFIX,tagmanager.google.com
+DOMAIN-SUFFIX,analytics.google.com
+
+# ==========================================
+# Other Google Services
+# ==========================================
+
+DOMAIN-SUFFIX,store.google.com
+DOMAIN-SUFFIX,ads.google.com
+DOMAIN-SUFFIX,fi.google.com
+DOMAIN-SUFFIX,voice.google.com
+DOMAIN-SUFFIX,wallet.google.com
+DOMAIN-SUFFIX,earth.google.com
+DOMAIN-SUFFIX,googleblog.com
+DOMAIN-SUFFIX,withgoogle.com
