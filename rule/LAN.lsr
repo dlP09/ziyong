@@ -1,46 +1,31 @@
 
-# LAN - Local Area Network
-# ==============================
+# ======================================
+# Loon LAN - Ultimate Core
+# IPv4 / IPv6 / Local Domain
+# Policy: DIRECT
+# ======================================
 
-# 1. Localhost / Loopback
-IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
-IP-CIDR,0.0.0.0/8,DIRECT,no-resolve
-IP-CIDR,::1/128,DIRECT,no-resolve
-
-# 2. Private IPv4 (RFC1918)
+# ---------- IPv4 Private ----------
 IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 
-# 3. Link-Local IPv4
+# ---------- IPv4 Loopback ----------
+IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+
+# ---------- IPv4 Link Local ----------
 IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
 
-# 4. Shared Address Space / CGNAT
-IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
-
-# 5. Special / Reserved IPv4
-IP-CIDR,192.0.0.0/24,DIRECT,no-resolve
-IP-CIDR,192.0.2.0/24,DIRECT,no-resolve
-IP-CIDR,198.18.0.0/15,DIRECT,no-resolve
-IP-CIDR,198.51.100.0/24,DIRECT,no-resolve
-IP-CIDR,203.0.113.0/24,DIRECT,no-resolve
-IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
-IP-CIDR,240.0.0.0/4,DIRECT,no-resolve
-
-# 6. IPv6 Loopback / Unspecified
-IP-CIDR6,::/128,DIRECT,no-resolve
+# ---------- IPv6 Loopback ----------
 IP-CIDR6,::1/128,DIRECT,no-resolve
 
-# 7. IPv6 Unique Local Address
+# ---------- IPv6 Unique Local ----------
 IP-CIDR6,fc00::/7,DIRECT,no-resolve
 
-# 8. IPv6 Link-Local
+# ---------- IPv6 Link Local ----------
 IP-CIDR6,fe80::/10,DIRECT,no-resolve
 
-# 9. IPv6 Multicast
-IP-CIDR6,ff00::/8,DIRECT,no-resolve
-
-# 10. Local Domain
+# ---------- Local Domains ----------
 DOMAIN,localhost,DIRECT
 DOMAIN-SUFFIX,localhost,DIRECT
 DOMAIN-SUFFIX,local,DIRECT
@@ -50,11 +35,6 @@ DOMAIN-SUFFIX,home.arpa,DIRECT
 DOMAIN-SUFFIX,internal,DIRECT
 DOMAIN-SUFFIX,localdomain,DIRECT
 
-# 11. Common Local Services
-DOMAIN-SUFFIX,local,DIRECT
-DOMAIN-SUFFIX,homekit,DIRECT
-DOMAIN-SUFFIX,airplay,DIRECT
-DOMAIN-SUFFIX,bonjour,DIRECT
-DOMAIN-SUFFIX,printer,DIRECT
-DOMAIN-SUFFIX,plex.direct,DIRECT
-DOMAIN-SUFFIX,dsm,DIRECT
+# ---------- Local Device Discovery ----------
+DOMAIN,ip6-localhost,DIRECT
+DOMAIN,ip6-loopback,DIRECT
