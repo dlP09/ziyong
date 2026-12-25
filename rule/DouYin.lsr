@@ -1,8 +1,8 @@
-# ==========================================
-# DouYin
-# ==========================================
+# DouYin Global Reachable Service Rule Set
+# Mainland Douyin service domains and global delivery hostnames.
+# TikTok is a separate product and is intentionally not merged into Douyin.
 
-# Main Site & Short Links
+# Main site, short links and official web services
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,douyinstatic.com
 DOMAIN-SUFFIX,douyinvod.com
@@ -12,7 +12,7 @@ DOMAIN-SUFFIX,iesdouyin.com
 DOMAIN-SUFFIX,iesdouyin.net
 DOMAIN-SUFFIX,douyinlive.com
 
-# Account, Login & Core Services
+# Account, login, app APIs and ByteDance service domains
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,bytedance.com
@@ -21,7 +21,7 @@ DOMAIN-SUFFIX,bytedns.net
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,ixigua.com
 
-# Video, Image, Live & CDN
+# Video, image, live and delivery resources
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,bytecdn.cn
 DOMAIN-SUFFIX,bytecdn.com
@@ -29,11 +29,11 @@ DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,bytescm.com
 
-# Douyin Mini Programs & Related Services
+# Open platform, creator and local-life services
 DOMAIN-SUFFIX,open.douyin.com
 DOMAIN-SUFFIX,life.douyin.com
 DOMAIN-SUFFIX,live.douyin.com
 DOMAIN-SUFFIX,creator.douyin.com
 DOMAIN-SUFFIX,e.douyin.com
 
-# No dedicated IP ranges added: shared CDN/cloud ranges are excluded.
+# No dedicated global IP ranges added: shared CDN and cloud networks are excluded.
