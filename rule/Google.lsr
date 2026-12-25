@@ -1,8 +1,189 @@
-# ==========================================
-# Google Main
-# ==========================================
+# Google Global Rule Set
+# Worldwide Google consumer services, APIs, workspace and infrastructure domains
+# YouTube and Google AI dedicated hostnames are maintained in their own rule sets.
 
+# Main domains, localized search and regional country domains
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.ad
+DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.al
+DOMAIN-SUFFIX,google.am
+DOMAIN-SUFFIX,google.at
+DOMAIN-SUFFIX,google.az
+DOMAIN-SUFFIX,google.ba
+DOMAIN-SUFFIX,google.be
+DOMAIN-SUFFIX,google.bg
+DOMAIN-SUFFIX,google.bi
+DOMAIN-SUFFIX,google.bj
+DOMAIN-SUFFIX,google.bs
+DOMAIN-SUFFIX,google.bt
+DOMAIN-SUFFIX,google.by
+DOMAIN-SUFFIX,google.ca
+DOMAIN-SUFFIX,google.cat
+DOMAIN-SUFFIX,google.ch
+DOMAIN-SUFFIX,google.cl
+DOMAIN-SUFFIX,google.cm
+DOMAIN-SUFFIX,google.co.ao
+DOMAIN-SUFFIX,google.co.bw
+DOMAIN-SUFFIX,google.co.ck
+DOMAIN-SUFFIX,google.co.cr
+DOMAIN-SUFFIX,google.co.id
+DOMAIN-SUFFIX,google.co.il
+DOMAIN-SUFFIX,google.co.in
+DOMAIN-SUFFIX,google.co.jp
+DOMAIN-SUFFIX,google.co.ke
+DOMAIN-SUFFIX,google.co.kr
+DOMAIN-SUFFIX,google.co.ls
+DOMAIN-SUFFIX,google.co.ma
+DOMAIN-SUFFIX,google.co.mz
+DOMAIN-SUFFIX,google.co.nz
+DOMAIN-SUFFIX,google.co.th
+DOMAIN-SUFFIX,google.co.tz
+DOMAIN-SUFFIX,google.co.ug
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.co.uz
+DOMAIN-SUFFIX,google.co.ve
+DOMAIN-SUFFIX,google.co.vi
+DOMAIN-SUFFIX,google.co.za
+DOMAIN-SUFFIX,google.co.zm
+DOMAIN-SUFFIX,google.co.zw
+DOMAIN-SUFFIX,google.com.af
+DOMAIN-SUFFIX,google.com.ag
+DOMAIN-SUFFIX,google.com.ai
+DOMAIN-SUFFIX,google.com.ar
+DOMAIN-SUFFIX,google.com.au
+DOMAIN-SUFFIX,google.com.bd
+DOMAIN-SUFFIX,google.com.bh
+DOMAIN-SUFFIX,google.com.bo
+DOMAIN-SUFFIX,google.com.br
+DOMAIN-SUFFIX,google.com.by
+DOMAIN-SUFFIX,google.com.bz
+DOMAIN-SUFFIX,google.com.co
+DOMAIN-SUFFIX,google.com.cu
+DOMAIN-SUFFIX,google.com.cy
+DOMAIN-SUFFIX,google.com.do
+DOMAIN-SUFFIX,google.com.ec
+DOMAIN-SUFFIX,google.com.eg
+DOMAIN-SUFFIX,google.com.et
+DOMAIN-SUFFIX,google.com.fj
+DOMAIN-SUFFIX,google.com.gh
+DOMAIN-SUFFIX,google.com.gi
+DOMAIN-SUFFIX,google.com.gr
+DOMAIN-SUFFIX,google.com.gt
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,google.com.jm
+DOMAIN-SUFFIX,google.com.kh
+DOMAIN-SUFFIX,google.com.kw
+DOMAIN-SUFFIX,google.com.lb
+DOMAIN-SUFFIX,google.com.ly
+DOMAIN-SUFFIX,google.com.mm
+DOMAIN-SUFFIX,google.com.mt
+DOMAIN-SUFFIX,google.com.mx
+DOMAIN-SUFFIX,google.com.my
+DOMAIN-SUFFIX,google.com.na
+DOMAIN-SUFFIX,google.com.ng
+DOMAIN-SUFFIX,google.com.ni
+DOMAIN-SUFFIX,google.com.np
+DOMAIN-SUFFIX,google.com.om
+DOMAIN-SUFFIX,google.com.pa
+DOMAIN-SUFFIX,google.com.pe
+DOMAIN-SUFFIX,google.com.pg
+DOMAIN-SUFFIX,google.com.ph
+DOMAIN-SUFFIX,google.com.pk
+DOMAIN-SUFFIX,google.com.pr
+DOMAIN-SUFFIX,google.com.py
+DOMAIN-SUFFIX,google.com.qa
+DOMAIN-SUFFIX,google.com.sa
+DOMAIN-SUFFIX,google.com.sb
+DOMAIN-SUFFIX,google.com.sg
+DOMAIN-SUFFIX,google.com.sl
+DOMAIN-SUFFIX,google.com.sv
+DOMAIN-SUFFIX,google.com.tj
+DOMAIN-SUFFIX,google.com.tr
+DOMAIN-SUFFIX,google.com.tw
+DOMAIN-SUFFIX,google.com.ua
+DOMAIN-SUFFIX,google.com.uy
+DOMAIN-SUFFIX,google.com.vc
+DOMAIN-SUFFIX,google.com.vn
+DOMAIN-SUFFIX,google.cz
+DOMAIN-SUFFIX,google.de
+DOMAIN-SUFFIX,google.dj
+DOMAIN-SUFFIX,google.dk
+DOMAIN-SUFFIX,google.dm
+DOMAIN-SUFFIX,google.dz
+DOMAIN-SUFFIX,google.ee
+DOMAIN-SUFFIX,google.es
+DOMAIN-SUFFIX,google.fi
+DOMAIN-SUFFIX,google.fr
+DOMAIN-SUFFIX,google.ge
+DOMAIN-SUFFIX,google.gg
+DOMAIN-SUFFIX,google.gl
+DOMAIN-SUFFIX,google.gm
+DOMAIN-SUFFIX,google.gr
+DOMAIN-SUFFIX,google.gy
+DOMAIN-SUFFIX,google.hn
+DOMAIN-SUFFIX,google.hr
+DOMAIN-SUFFIX,google.ht
+DOMAIN-SUFFIX,google.hu
+DOMAIN-SUFFIX,google.ie
+DOMAIN-SUFFIX,google.im
+DOMAIN-SUFFIX,google.iq
+DOMAIN-SUFFIX,google.is
+DOMAIN-SUFFIX,google.it
+DOMAIN-SUFFIX,google.je
+DOMAIN-SUFFIX,google.jo
+DOMAIN-SUFFIX,google.kg
+DOMAIN-SUFFIX,google.kz
+DOMAIN-SUFFIX,google.la
+DOMAIN-SUFFIX,google.li
+DOMAIN-SUFFIX,google.lk
+DOMAIN-SUFFIX,google.lt
+DOMAIN-SUFFIX,google.lu
+DOMAIN-SUFFIX,google.lv
+DOMAIN-SUFFIX,google.md
+DOMAIN-SUFFIX,google.me
+DOMAIN-SUFFIX,google.mg
+DOMAIN-SUFFIX,google.mk
+DOMAIN-SUFFIX,google.ml
+DOMAIN-SUFFIX,google.mn
+DOMAIN-SUFFIX,google.ms
+DOMAIN-SUFFIX,google.mu
+DOMAIN-SUFFIX,google.mv
+DOMAIN-SUFFIX,google.mw
+DOMAIN-SUFFIX,google.ne
+DOMAIN-SUFFIX,google.nl
+DOMAIN-SUFFIX,google.no
+DOMAIN-SUFFIX,google.nr
+DOMAIN-SUFFIX,google.nu
+DOMAIN-SUFFIX,google.pl
+DOMAIN-SUFFIX,google.pn
+DOMAIN-SUFFIX,google.ps
+DOMAIN-SUFFIX,google.pt
+DOMAIN-SUFFIX,google.ro
+DOMAIN-SUFFIX,google.rs
+DOMAIN-SUFFIX,google.ru
+DOMAIN-SUFFIX,google.rw
+DOMAIN-SUFFIX,google.sc
+DOMAIN-SUFFIX,google.se
+DOMAIN-SUFFIX,google.sh
+DOMAIN-SUFFIX,google.si
+DOMAIN-SUFFIX,google.sk
+DOMAIN-SUFFIX,google.sm
+DOMAIN-SUFFIX,google.sn
+DOMAIN-SUFFIX,google.so
+DOMAIN-SUFFIX,google.sr
+DOMAIN-SUFFIX,google.st
+DOMAIN-SUFFIX,google.td
+DOMAIN-SUFFIX,google.tg
+DOMAIN-SUFFIX,google.tl
+DOMAIN-SUFFIX,google.tm
+DOMAIN-SUFFIX,google.tn
+DOMAIN-SUFFIX,google.to
+DOMAIN-SUFFIX,google.tt
+DOMAIN-SUFFIX,google.vu
+DOMAIN-SUFFIX,google.ws
+DOMAIN-SUFFIX,googlecat.com
+DOMAIN-SUFFIX,googleusercontent.cn
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,gstatic.com
@@ -12,27 +193,7 @@ DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,google.dev
 DOMAIN-SUFFIX,google.org
 
-# ==========================================
-# Google Search
-# ==========================================
-
-DOMAIN-SUFFIX,google.co.uk
-DOMAIN-SUFFIX,google.ca
-DOMAIN-SUFFIX,google.com.au
-DOMAIN-SUFFIX,google.de
-DOMAIN-SUFFIX,google.fr
-DOMAIN-SUFFIX,google.co.jp
-DOMAIN-SUFFIX,google.co.kr
-DOMAIN-SUFFIX,google.co.in
-DOMAIN-SUFFIX,google.com.sg
-DOMAIN-SUFFIX,google.com.tw
-DOMAIN-SUFFIX,google.com.hk
-DOMAIN-SUFFIX,googleusercontent.cn
-
-# ==========================================
-# Google Account
-# ==========================================
-
+# Accounts, authentication and APIs
 DOMAIN-SUFFIX,accounts.google.com
 DOMAIN-SUFFIX,googleaccount.com
 DOMAIN-SUFFIX,oauth2.googleapis.com
@@ -47,18 +208,9 @@ DOMAIN-SUFFIX,clients4.google.com
 DOMAIN-SUFFIX,clients5.google.com
 DOMAIN-SUFFIX,clients6.google.com
 
-# ==========================================
-# Gmail
-# ==========================================
-
+# Gmail, Drive, Photos and Workspace
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,googlemail.com
-DOMAIN-SUFFIX,mail.google.com
-
-# ==========================================
-# Google Drive & Workspace
-# ==========================================
-
 DOMAIN-SUFFIX,drive.google.com
 DOMAIN-SUFFIX,drive.usercontent.google.com
 DOMAIN-SUFFIX,googledrive.com
@@ -71,19 +223,11 @@ DOMAIN-SUFFIX,script.google.com
 DOMAIN-SUFFIX,keep.google.com
 DOMAIN-SUFFIX,takeout.google.com
 DOMAIN-SUFFIX,workspace.google.com
-
-# ==========================================
-# Google Photos
-# ==========================================
-
 DOMAIN-SUFFIX,photos.google.com
 DOMAIN-SUFFIX,photos.googleusercontent.com
 DOMAIN-SUFFIX,ggpht.com
 
-# ==========================================
-# Google Play & Android
-# ==========================================
-
+# Android, Play, maps and translation
 DOMAIN-SUFFIX,play.google.com
 DOMAIN-SUFFIX,play.googleapis.com
 DOMAIN-SUFFIX,googleplay.com
@@ -93,11 +237,6 @@ DOMAIN-SUFFIX,android.googleapis.com
 DOMAIN-SUFFIX,dl.google.com
 DOMAIN-SUFFIX,update.googleapis.com
 DOMAIN-SUFFIX,connectivitycheck.gstatic.com
-
-# ==========================================
-# Google Maps
-# ==========================================
-
 DOMAIN-SUFFIX,maps.google.com
 DOMAIN-SUFFIX,maps.googleapis.com
 DOMAIN-SUFFIX,maps.gstatic.com
@@ -106,18 +245,10 @@ DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,kh.google.com
 DOMAIN-SUFFIX,khm.google.com
 DOMAIN-SUFFIX,streetviewpixels-pa.googleapis.com
-
-# ==========================================
-# Google Translate
-# ==========================================
-
 DOMAIN-SUFFIX,translate.google.com
 DOMAIN-SUFFIX,translate.googleapis.com
 
-# ==========================================
-# Google Cloud & Firebase
-# ==========================================
-
+# Cloud, Firebase, fonts, security and static resources
 DOMAIN-SUFFIX,cloud.google.com
 DOMAIN-SUFFIX,googlecloud.com
 DOMAIN-SUFFIX,firebase.google.com
@@ -126,11 +257,6 @@ DOMAIN-SUFFIX,firebasedatabase.app
 DOMAIN-SUFFIX,appspot.com
 DOMAIN-SUFFIX,run.app
 DOMAIN-SUFFIX,storage.googleapis.com
-
-# ==========================================
-# Google Fonts & Static
-# ==========================================
-
 DOMAIN-SUFFIX,fonts.googleapis.com
 DOMAIN-SUFFIX,fonts.gstatic.com
 DOMAIN-SUFFIX,ajax.googleapis.com
@@ -140,28 +266,15 @@ DOMAIN-SUFFIX,encrypted-tbn1.gstatic.com
 DOMAIN-SUFFIX,encrypted-tbn2.gstatic.com
 DOMAIN-SUFFIX,encrypted-tbn3.gstatic.com
 
-# ==========================================
-# Google Analytics & Advertising
-# ==========================================
-
+# Ads, news, communication and developer services
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,doubleclick.net
-
-# ==========================================
-# Google Security
-# ==========================================
-
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,safebrowsing.googleapis.com
 DOMAIN-SUFFIX,csp.withgoogle.com
-
-# ==========================================
-# Google News & Information
-# ==========================================
-
 DOMAIN-SUFFIX,news.google.com
 DOMAIN-SUFFIX,blogger.com
 DOMAIN-SUFFIX,blogspot.com
@@ -169,21 +282,11 @@ DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,groups.google.com
 DOMAIN-SUFFIX,scholar.google.com
 DOMAIN-SUFFIX,patents.google.com
-
-# ==========================================
-# Google Communication
-# ==========================================
-
 DOMAIN-SUFFIX,meet.google.com
 DOMAIN-SUFFIX,chat.google.com
 DOMAIN-SUFFIX,calendar.google.com
 DOMAIN-SUFFIX,classroom.google.com
 DOMAIN-SUFFIX,contacts.google.com
-
-# ==========================================
-# Google Chrome & Developers
-# ==========================================
-
 DOMAIN-SUFFIX,chrome.google.com
 DOMAIN-SUFFIX,chromium.org
 DOMAIN-SUFFIX,googlechromelabs.com
@@ -192,11 +295,6 @@ DOMAIN-SUFFIX,console.cloud.google.com
 DOMAIN-SUFFIX,search.google.com
 DOMAIN-SUFFIX,tagmanager.google.com
 DOMAIN-SUFFIX,analytics.google.com
-
-# ==========================================
-# Other Google Services
-# ==========================================
-
 DOMAIN-SUFFIX,store.google.com
 DOMAIN-SUFFIX,ads.google.com
 DOMAIN-SUFFIX,fi.google.com
@@ -206,59 +304,5 @@ DOMAIN-SUFFIX,earth.google.com
 DOMAIN-SUFFIX,googleblog.com
 DOMAIN-SUFFIX,withgoogle.com
 
-# ==========================================
-# Google IPv4
-# ==========================================
-
-IP-CIDR,8.8.4.0/24,no-resolve
-IP-CIDR,8.8.8.0/24,no-resolve
-IP-CIDR,8.34.208.0/20,no-resolve
-IP-CIDR,8.35.192.0/20,no-resolve
-IP-CIDR,8.228.0.0/14,no-resolve
-IP-CIDR,8.232.0.0/14,no-resolve
-IP-CIDR,23.236.48.0/20,no-resolve
-IP-CIDR,23.251.128.0/19,no-resolve
-IP-CIDR,34.64.0.0/10,no-resolve
-IP-CIDR,34.128.0.0/10,no-resolve
-IP-CIDR,35.184.0.0/13,no-resolve
-IP-CIDR,35.192.0.0/12,no-resolve
-IP-CIDR,35.208.0.0/12,no-resolve
-IP-CIDR,35.224.0.0/12,no-resolve
-IP-CIDR,35.240.0.0/13,no-resolve
-IP-CIDR,64.18.0.0/20,no-resolve
-IP-CIDR,64.233.160.0/19,no-resolve
-IP-CIDR,66.102.0.0/20,no-resolve
-IP-CIDR,66.249.64.0/19,no-resolve
-IP-CIDR,72.14.192.0/18,no-resolve
-IP-CIDR,74.125.0.0/16,no-resolve
-IP-CIDR,108.177.8.0/21,no-resolve
-IP-CIDR,130.211.0.0/16,no-resolve
-IP-CIDR,142.250.0.0/15,no-resolve
-IP-CIDR,172.217.0.0/16,no-resolve
-IP-CIDR,173.194.0.0/16,no-resolve
-IP-CIDR,192.178.0.0/15,no-resolve
-IP-CIDR,199.36.153.8/30,no-resolve
-IP-CIDR,199.36.153.4/30,no-resolve
-IP-CIDR,216.58.192.0/19,no-resolve
-IP-CIDR,216.239.32.0/19,no-resolve
-IP-CIDR,216.252.220.0/22,no-resolve
-
-# ==========================================
-# Google IPv6
-# ==========================================
-
-IP6-CIDR,2001:4860::/32,no-resolve
-IP6-CIDR,2404:6800::/32,no-resolve
-IP6-CIDR,2404:f340::/32,no-resolve
-IP6-CIDR,2600:1900::/29,no-resolve
-IP6-CIDR,2605:ef80::/32,no-resolve
-IP6-CIDR,2606:40::/32,no-resolve
-IP6-CIDR,2606:73c0::/32,no-resolve
-IP6-CIDR,2607:1c0:241:40::/60,no-resolve
-IP6-CIDR,2607:1c0:300::/40,no-resolve
-IP6-CIDR,2607:f8b0::/32,no-resolve
-IP6-CIDR,2620:11a:a000::/40,no-resolve
-IP6-CIDR,2620:120:e000::/40,no-resolve
-IP6-CIDR,2800:3f0::/32,no-resolve
-IP6-CIDR,2a00:1450::/32,no-resolve
-IP6-CIDR,2c0f:fb50::/32,no-resolve
+# Google-owned service IPs are maintained separately using Google's official
+# goog.json minus cloud.json method; do not use broad Google Cloud ranges here.
