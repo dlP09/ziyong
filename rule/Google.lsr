@@ -205,3 +205,60 @@ DOMAIN-SUFFIX,wallet.google.com
 DOMAIN-SUFFIX,earth.google.com
 DOMAIN-SUFFIX,googleblog.com
 DOMAIN-SUFFIX,withgoogle.com
+
+# ==========================================
+# Google IPv4
+# ==========================================
+
+IP-CIDR,8.8.4.0/24,no-resolve
+IP-CIDR,8.8.8.0/24,no-resolve
+IP-CIDR,8.34.208.0/20,no-resolve
+IP-CIDR,8.35.192.0/20,no-resolve
+IP-CIDR,8.228.0.0/14,no-resolve
+IP-CIDR,8.232.0.0/14,no-resolve
+IP-CIDR,23.236.48.0/20,no-resolve
+IP-CIDR,23.251.128.0/19,no-resolve
+IP-CIDR,34.64.0.0/10,no-resolve
+IP-CIDR,34.128.0.0/10,no-resolve
+IP-CIDR,35.184.0.0/13,no-resolve
+IP-CIDR,35.192.0.0/12,no-resolve
+IP-CIDR,35.208.0.0/12,no-resolve
+IP-CIDR,35.224.0.0/12,no-resolve
+IP-CIDR,35.240.0.0/13,no-resolve
+IP-CIDR,64.18.0.0/20,no-resolve
+IP-CIDR,64.233.160.0/19,no-resolve
+IP-CIDR,66.102.0.0/20,no-resolve
+IP-CIDR,66.249.64.0/19,no-resolve
+IP-CIDR,72.14.192.0/18,no-resolve
+IP-CIDR,74.125.0.0/16,no-resolve
+IP-CIDR,108.177.8.0/21,no-resolve
+IP-CIDR,130.211.0.0/16,no-resolve
+IP-CIDR,142.250.0.0/15,no-resolve
+IP-CIDR,172.217.0.0/16,no-resolve
+IP-CIDR,173.194.0.0/16,no-resolve
+IP-CIDR,192.178.0.0/15,no-resolve
+IP-CIDR,199.36.153.8/30,no-resolve
+IP-CIDR,199.36.153.4/30,no-resolve
+IP-CIDR,216.58.192.0/19,no-resolve
+IP-CIDR,216.239.32.0/19,no-resolve
+IP-CIDR,216.252.220.0/22,no-resolve
+
+# ==========================================
+# Google IPv6
+# ==========================================
+
+IP6-CIDR,2001:4860::/32,no-resolve
+IP6-CIDR,2404:6800::/32,no-resolve
+IP6-CIDR,2404:f340::/32,no-resolve
+IP6-CIDR,2600:1900::/29,no-resolve
+IP6-CIDR,2605:ef80::/32,no-resolve
+IP6-CIDR,2606:40::/32,no-resolve
+IP6-CIDR,2606:73c0::/32,no-resolve
+IP6-CIDR,2607:1c0:241:40::/60,no-resolve
+IP6-CIDR,2607:1c0:300::/40,no-resolve
+IP6-CIDR,2607:f8b0::/32,no-resolve
+IP6-CIDR,2620:11a:a000::/40,no-resolve
+IP6-CIDR,2620:120:e000::/40,no-resolve
+IP6-CIDR,2800:3f0::/32,no-resolve
+IP6-CIDR,2a00:1450::/32,no-resolve
+IP6-CIDR,2c0f:fb50::/32,no-resolve
