@@ -1,0 +1,17 @@
+# Meta AI Rule Set
+# Meta AI website, Meta account login, API and first-party CDN domains.
+# Keep these domains on the same policy so login, chat and media loading
+# do not split across different outbounds.
+
+# Core Meta AI domains
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+
+# Login, account and API services
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,graph.facebook.com
+DOMAIN-SUFFIX,connect.facebook.com
+
+# Images, uploads and static resources
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
