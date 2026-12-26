@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,microsoftcopilot.com
 
 # Perplexity, xAI and Meta AI
+DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
