@@ -25,14 +25,12 @@ DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,microsoftcopilot.com
 
-# Perplexity, xAI and Meta AI
-DOMAIN-SUFFIX,meta.com
+# Perplexity, xAI and Muse
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,meta.ai
 
 # Multi-model assistants and model platforms
 DOMAIN-SUFFIX,poe.com
