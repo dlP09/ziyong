@@ -48,3 +48,17 @@ DOMAIN,web-sdk-assets.spotifycdn.com
 DOMAIN,developer-assets.spotifycdn.com
 
 # No Spotify-dedicated IP ranges included: previously listed Fastly ranges are shared CDN space.
+
+# --- Auto-merged from upstream blackmatrix7/ios_rule_script on 2026-12-26 ---
+DOMAIN,cdn-spotify-experiments.conductrics.com
+DOMAIN,spotify.com.edgesuite.net
+DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,heads4-ak-spotify-com.akamaized.net
+DOMAIN-SUFFIX,spotify-com.akamaized.net
+DOMAIN-SUFFIX,spotify.app.link
+DOMAIN-SUFFIX,spotifynewsroom.jp
+DOMAIN-SUFFIX,spotilocal.com
+DOMAIN-KEYWORD,spotify
+USER-AGENT,Spotify*
+IP-CIDR,104.154.127.126/32,no-resolve
+IP-CIDR,35.186.224.47/32,no-resolve

@@ -37,3 +37,11 @@ DOMAIN-SUFFIX,creator.douyin.com
 DOMAIN-SUFFIX,e.douyin.com
 
 # No dedicated global IP ranges added: shared CDN and cloud networks are excluded.
+
+# --- Auto-merged from upstream blackmatrix7/ios_rule_script on 2026-12-26 ---
+DOMAIN,lf3-static.bytednsdoc.com
+DOMAIN,v5-dy-o-abtest.zjcdn.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,ixiguavideo.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,toutiao.com

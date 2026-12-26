@@ -30,3 +30,10 @@ DOMAIN-SUFFIX,console.amap.com
 DOMAIN-SUFFIX,api.amap.com
 
 # No dedicated IP ranges added: no reliable exclusive ranges confirmed.
+
+# --- Auto-merged from upstream blackmatrix7/ios_rule_script on 2026-12-26 ---
+DOMAIN-SUFFIX,a-map.cn
+DOMAIN-SUFFIX,a-map.co
+DOMAIN-SUFFIX,a-map.link
+DOMAIN-SUFFIX,a-map.vip
+DOMAIN-SUFFIX,anav.com
