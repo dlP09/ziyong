@@ -158,7 +158,6 @@ DOMAIN-SUFFIX,cognition.ai
 DOMAIN-SUFFIX,augmentcode.com
 DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,sourcegraph.com
-DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,manus.ai
 DOMAIN-SUFFIX,jasper.ai
@@ -185,3 +184,5 @@ DOMAIN-SUFFIX,litmaps.com
 # Foreign AI services only (2026-12-27 user decision); Chinese AI services excluded.
 # No IP ranges: AI frontends run on shared cloud/CDN; own-ASN ranges are
 # largely egress/compute, not core service endpoints.
+
+# githubcopilot.com lives in GitHub.lsr (deduped 2026-12-27).

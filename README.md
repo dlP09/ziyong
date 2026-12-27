@@ -2,15 +2,13 @@
 
 Loon 分流规则集（rule/*.lsr），由 Kai 维护：域名全面覆盖，IP 段只保留服务自有核心网络。
 
-## 规则顺序（重要）
+## 重叠已篩減（2026-12-27）
 
-多个规则集之间存在重叠条目，Loon 按顺序匹配，先命中先生效。建议顺序：
+各規則集之間已無精確重疊條目，每條規則只歸屬一個文件，按實際用途分配：
 
-1. **LAN** 最前
-2. **MetaAI 排在 Facebook 前面**（两者有 56 条相同规则：facebook.com、fbcdn.net、messenger.com 等域名 + 整段 AS32934 IP；MetaAI 在前，Muse 登录/媒体流量才走 MetaAI 策略）
-3. **YouTube 排在 Google 前面**（两者有 405 条相同规则，YouTube IP 段即 Google 核心段；YouTube 在前，视频流量才走 YouTube 策略）
+- Meta 共享域名（facebook.com、messenger.com、fbcdn 等）與 AS32934 核心 IP 段歸 **MetaAI**，Facebook 只留其專屬條目
+- YouTube 專屬域名歸 **YouTube**，Google 核心 IP 段歸 **Google**（YouTube 只留其 ASN 獨有前綴）
+- 字節海外基礎設施域名（byteoversea.com、byteintl.com 等）歸 **CapCut**，國內共享 CDN 域名歸 **DouYin**
+- githubcopilot.com 歸 **GitHub**
 
-其余规则集顺序不限，但注意以下真冲突（共享域名无法同时满足两边，排前面的一方会带走对方的对应流量，按自己的策略需求选一个优先）：
-
-- **CapCut 与 DouYin**：21 条相同的字节系 CDN 域名（ibyteimg.com、snssdk.com、bytedance.com 等）
-- **AI 与 GitHub**：githubcopilot.com（Copilot 跟 AI 还是跟 GitHub 走，二选一）
+因此規則順序不再影響命中結果（LAN 仍建議靠前）。注意後綴覆蓋關係仍存在（例如 AI 裡的 gemini.google.com 會被 Google 的 google.com 後綴覆蓋），這類跨集覆蓋按策略需求排順序即可。

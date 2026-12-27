@@ -9,7 +9,6 @@ DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutvod.com
 DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,capcutcdn-us.com
-DOMAIN-SUFFIX,ibyteimg.com
 DOMAIN-SUFFIX,byteeffecttos-g.com
 DOMAIN-SUFFIX,pipopay.com
 DOMAIN-SUFFIX,pipopayment.com
@@ -19,29 +18,16 @@ DOMAIN-SUFFIX,jianying.com
 DOMAIN-SUFFIX,vlabstatic.com
 DOMAIN-SUFFIX,vlabvod.com
 DOMAIN-SUFFIX,dreamina.capcut.com
-DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,ibytedtos.com
-DOMAIN-SUFFIX,bytescm.com
-DOMAIN-SUFFIX,bytecdn.com
-DOMAIN-SUFFIX,bytecdn.cn
-DOMAIN-SUFFIX,pstatp.com
-DOMAIN-SUFFIX,ipstatp.com
-DOMAIN-SUFFIX,snssdk.com
-DOMAIN-SUFFIX,bytedance.com
-DOMAIN-SUFFIX,bytedance.net
-DOMAIN-SUFFIX,bytedance.cn
-DOMAIN-SUFFIX,bytedns.net
-DOMAIN-SUFFIX,bytedns1.com
-DOMAIN-SUFFIX,bytedns2.com
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,byteintl.com
-DOMAIN-SUFFIX,bytedanceapi.com
-DOMAIN-SUFFIX,byted-static.com
 DOMAIN-SUFFIX,byteeffecttos.com
-DOMAIN-SUFFIX,bytetos.com
 DOMAIN-SUFFIX,ttdns1.com
 DOMAIN-SUFFIX,ttdns2.com
 USER-AGENT,CapCut
 
 # No IP ranges: ByteDance/Volcano Engine prefixes are shared cloud
 # infrastructure, not core service ranges (2026-12-27 user decision).
+
+# Domestic/shared ByteDance CDN domains live in DouYin.lsr (deduped 2026-12-27);
+# overseas ByteDance infrastructure domains remain above.

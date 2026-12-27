@@ -225,7 +225,6 @@ DOMAIN-SUFFIX,takeout.google.com
 DOMAIN-SUFFIX,workspace.google.com
 DOMAIN-SUFFIX,photos.google.com
 DOMAIN-SUFFIX,photos.googleusercontent.com
-DOMAIN-SUFFIX,ggpht.com
 
 # Android, Play, maps and translation
 DOMAIN-SUFFIX,play.google.com
@@ -309,7 +308,6 @@ DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,cloudfunctions.net
-DOMAIN-SUFFIX,gvt1.com
 
 
 # Additional regional / country domains (verified 2026-12-27: resolve via Google DoH into goog.json service ranges)
@@ -417,7 +415,6 @@ DOMAIN-SUFFIX,googlecommerce.com
 DOMAIN-SUFFIX,googleplex.com
 DOMAIN-SUFFIX,gstatic.cn
 DOMAIN-SUFFIX,gstaticcnapps.cn
-DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,hangouts.google.com
 DOMAIN-SUFFIX,home.google.com
 DOMAIN-SUFFIX,lens.google.com
@@ -770,11 +767,6 @@ DOMAIN-SUFFIX,workloadmanager.googleapis.com
 DOMAIN-SUFFIX,workspaceevents.googleapis.com
 DOMAIN-SUFFIX,workstations.googleapis.com
 DOMAIN-SUFFIX,www.googleapis.com
-DOMAIN-SUFFIX,youtube.googleapis.com
-DOMAIN-SUFFIX,youtubeanalytics.googleapis.com
-DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
-DOMAIN-SUFFIX,youtubei.googleapis.com
-DOMAIN-SUFFIX,youtubereporting.googleapis.com
 
 # gstatic.com / googleusercontent.com endpoints (explicit; already covered by parent suffixes above)
 DOMAIN-SUFFIX,blogger.googleusercontent.com
@@ -1197,3 +1189,5 @@ IP-CIDR6,2800:3f0::/32,no-resolve
 IP-CIDR6,2a00:1450::/32,no-resolve
 IP-CIDR6,2a03:ace0::/32,no-resolve
 IP-CIDR6,2c0f:fb50::/32,no-resolve
+
+# YouTube-specific domains live in YouTube.lsr (deduped 2026-12-27).
