@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,meta.com
 
 # Muse agent VM endpoints (hatch.metaaivm.com, <vm_id>.metaaivm.com)
 DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
 
 # Login, account and API services
 DOMAIN-SUFFIX,facebook.com
@@ -24,6 +25,7 @@ DOMAIN-SUFFIX,accountkit.com
 
 # Images, uploads and static resources
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fbcdn.com
 DOMAIN-SUFFIX,tfbnw.net
