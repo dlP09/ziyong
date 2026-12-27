@@ -12,3 +12,25 @@ Loon 分流规则集（rule/*.lsr），由 Kai 维护：域名全面覆盖，IP 
 - githubcopilot.com 歸 **GitHub**
 
 因此規則順序不再影響命中結果（LAN 仍建議靠前）。注意後綴覆蓋關係仍存在（例如 AI 裡的 gemini.google.com 會被 Google 的 google.com 後綴覆蓋），這類跨集覆蓋按策略需求排順序即可。
+
+## 建議順序（Loon 中從上到下）
+
+精確重疊已篩減，但後綴覆蓋仍在：專屬規則集要排在大而全的規則集前面，否則專屬域名會被對方的後綴截走。
+
+1. LAN
+2. AI（15 個 Google AI 域名如 gemini.google.com 會被 Google 的 google.com 後綴覆蓋，AI 在前才跟 AI 策略）
+3. YouTube（8 個域名如 youtubei.googleapis.com 會被 Google 後綴覆蓋）
+4. Facebook（5 個專屬子域名如 developers.facebook.com 會被 MetaAI 的 facebook.com 後綴覆蓋；Facebook 在前，專屬子域名跟 Facebook 策略，其餘 facebook.com 流量落到 MetaAI）
+5. MetaAI
+6. Apple
+7. BiliBili
+8. DouYin
+9. GaoDe
+10. GitHub
+11. Spotify
+12. Telegram
+13. CapCut
+14. Jable
+15. Google（IP 段覆蓋面大，靠後）
+16. Cloudflare（官方 IP 段匹配一切 CF 託管站點，必須靠後、FINAL 之前）
+17. FINAL（兜底）
