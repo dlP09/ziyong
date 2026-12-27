@@ -4,6 +4,7 @@
 # do not split across different outbounds.
 
 # Core Meta AI domains
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 

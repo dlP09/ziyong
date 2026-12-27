@@ -50,8 +50,7 @@ DOMAIN-SUFFIX,microsoft.ai
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,edgeservices.bing.com
 
-# Perplexity, xAI and Muse
-DOMAIN-SUFFIX,muse.ai
+# Perplexity and xAI
 DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
