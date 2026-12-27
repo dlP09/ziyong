@@ -49,7 +49,7 @@ ipasn-url = https://raw.githubusercontent.com/P3TERX/GeoLite.mmdb/download/GeoLi
 #跳过某个域名或者IP段
 skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlynatics.com
 
-bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12/24,203.0.113.0/24,224.0.0.0/4,255.255.255.255/32
+bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,203.0.113.0/24,224.0.0.0/4,255.255.255.255/32
 
 #DNS
 dns-server = 119.29.29.29,223.5.5.5
@@ -60,11 +60,11 @@ Tailscale = tailscale,allow-inbound=true,hostname="iphone17",accept-dns=false
 
 #节点远程订阅
 [Remote Proxy]
-新加坡 = https://bytevirt.098800.xyz:2096/sub/新加坡,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,parser-plugin=2eb01865a133eec1446a229033c416a2
-自建 = http://newjersey.098800.xyz:2096/sub/us,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=false,flexible-sni=false,parser-plugin=2eb01865a133eec1446a229033c416a2
-cfoo = https://cfoo-4ia.pages.dev/sub?token=261c797b2c74bd3a2ad754910ff79c9c,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=false,flexible-sni=false,parser-plugin=fbdb76a56495f8af4d0a5b5c3a253dce
+新加坡 = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,parser-plugin=2eb01865a133eec1446a229033c416a2
+自建 = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=false,flexible-sni=false,parser-plugin=2eb01865a133eec1446a229033c416a2
+cfoo = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=false,flexible-sni=false,parser-plugin=fbdb76a56495f8af4d0a5b5c3a253dce
 
-云洞 = http://179.255.103.247:3386/gw/54470543f4d9734e16c2d0977af26f9e,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,parser-plugin=fbdb76a56495f8af4d0a5b5c3a253dce
+云洞 = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,parser-plugin=fbdb76a56495f8af4d0a5b5c3a253dce
 
 [Remote Filter]
 全球家寬 = NameRegex, FilterKey = "家宽"
