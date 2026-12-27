@@ -7,6 +7,9 @@
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 
+# Muse agent VM endpoints (hatch.metaaivm.com, <vm_id>.metaaivm.com)
+DOMAIN-SUFFIX,metaaivm.com
+
 # Login, account and API services
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,graph.facebook.com
