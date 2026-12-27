@@ -220,7 +220,7 @@ https://raw.githubusercontent.com/mc2u/Loon/refs/heads/main/Plugins/loon_resourc
 https://ddgksf2013.top/module/ScriptHub.Loon.plugin, policy=香港自动策略, enabled=true
 
 [Mitm]
-hostname=
-ca-p12=
-ca-passphrase=
+hostname =
+ca-p12 =
+ca-passphrase =
 skip-server-cert-verify=false
