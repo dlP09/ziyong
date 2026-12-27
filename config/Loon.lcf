@@ -221,6 +221,4 @@ https://ddgksf2013.top/module/ScriptHub.Loon.plugin, policy=香港自动策略, 
 
 [Mitm]
 hostname =
-ca-p12 =
-ca-passphrase =
 skip-server-cert-verify=false
