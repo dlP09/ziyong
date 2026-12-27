@@ -114,21 +114,22 @@ FINAL,兜底策略
 #分流规则
 [Remote Rule]
 https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/Block/hgdj.lpx, policy=REJECT, tag=hgdj.lpx, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/MetaAI.lsr, policy=AI家寬節點, tag=MetaAI.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/AI.lsr, policy=AI手动策略, tag=AI.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Facebook.lsr, policy=美国手动策略, tag=Facebook.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Cloudflare.lsr, policy=美国手动策略, tag=Cloudflare.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Jable.lsr, policy=香港自動, tag=jable.tv, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Telegram.lsr, policy=美国手动策略, tag=Telegram.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/GitHub.lsr, policy=美国手动策略, tag=GitHub.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Spotify.lsr, policy=香港自動, tag=Spotify.list, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/YouTube.lsr, policy=新加坡自動, tag=YouTube.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Google.lsr, policy=美国手动策略, tag=Google.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Apple.lsr, policy=苹果服务, tag=Apple.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/GaoDe.lsr, policy=DIRECT, tag=GaoDe.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/DouYin.lsr, policy=DIRECT, tag=DouYin.lsr, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/BiliBili.lsr, policy=DIRECT, tag=BiliBili.lsr, enabled=true
 https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/LAN.lsr, policy=DIRECT, tag=LAN, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/BiliBili.lsr, policy=DIRECT, tag=BiliBili.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/DouYin.lsr, policy=DIRECT, tag=DouYin.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/GaoDe.lsr, policy=DIRECT, tag=GaoDe.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Apple.lsr, policy=苹果服务, tag=Apple.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/AI.lsr, policy=AI手动策略, tag=AI.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/YouTube.lsr, policy=新加坡自動, tag=YouTube.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Facebook.lsr, policy=美国手动策略, tag=Facebook.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/MetaAI.lsr, policy=AI家寬節點, tag=MetaAI.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/GitHub.lsr, policy=美国手动策略, tag=GitHub.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Telegram.lsr, policy=美国手动策略, tag=Telegram.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Spotify.lsr, policy=香港自動, tag=Spotify.list, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/CapCut.lsr, policy=美国手动策略, tag=CapCut.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Jable.lsr, policy=香港自動, tag=jable.tv, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Google.lsr, policy=美国手动策略, tag=Google.lsr, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/refs/heads/main/rule/Cloudflare.lsr, policy=美国手动策略, tag=Cloudflare.lsr, enabled=true
 https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
