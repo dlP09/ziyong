@@ -44,4 +44,7 @@ DOMAIN-SUFFIX,creator.bilibili.com
 DOMAIN-SUFFIX,search.bilibili.com
 DOMAIN-SUFFIX,t.bilibili.com
 
+# Mainland .cn endpoints
+DOMAIN-SUFFIX,bilibili.cn
+
 # No dedicated global IP ranges added: shared CDN/PCDN/cloud ranges are excluded.

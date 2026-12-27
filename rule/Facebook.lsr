@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,developers.facebook.com
 DOMAIN-SUFFIX,graph.facebook.com
 DOMAIN-SUFFIX,business.facebook.com
 DOMAIN-SUFFIX,accountscenter.facebook.com
+DOMAIN,accountscenter.meta.com
 
 # Images, video, uploads and static resources
 DOMAIN-SUFFIX,fbcdn.net
@@ -33,7 +34,6 @@ DOMAIN-SUFFIX,tfbnw.net
 # Messenger and Facebook messaging entry points
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,m.me
-DOMAIN-SUFFIX,messengerdevelopers.com
 
 # Meta-owned network IPv4 (AS32934)
 IP-CIDR,31.13.24.0/21,no-resolve

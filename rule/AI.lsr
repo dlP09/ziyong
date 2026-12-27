@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,oaiusercontent.com
 # Anthropic / Claude
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
 # Google AI / Gemini (Google domains are also covered by Google.lsr)
@@ -17,16 +18,22 @@ DOMAIN,gemini.google.com
 DOMAIN,aistudio.google.com
 DOMAIN,ai.google.dev
 DOMAIN,generativelanguage.googleapis.com
-DOMAIN,deepmind.google
+DOMAIN-SUFFIX,deepmind.google
 DOMAIN,notebooklm.google.com
+DOMAIN,notebook.google.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,ai.google
+DOMAIN-SUFFIX,antigravity.google
 
 # Microsoft Copilot
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,copilot.com
-DOMAIN-SUFFIX,microsoftcopilot.com
 
 # Perplexity, xAI and Muse
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,grok.com
@@ -58,6 +65,7 @@ DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,pika.art
 DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,heygen.com
 DOMAIN-SUFFIX,synthesia.io
 
@@ -74,10 +82,18 @@ DOMAIN-SUFFIX,assemblyai.com
 # AI coding, agents and productivity
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorvm.com
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,codeiumdata.com
 DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,replit.dev
+DOMAIN-SUFFIX,replit.app
 DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,manus.im
@@ -85,7 +101,6 @@ DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,quillbot.com
-DOMAIN-SUFFIX,phind.com
 
 # Research and specialist AI
 DOMAIN-SUFFIX,consensus.app

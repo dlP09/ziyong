@@ -304,5 +304,12 @@ DOMAIN-SUFFIX,earth.google.com
 DOMAIN-SUFFIX,googleblog.com
 DOMAIN-SUFFIX,withgoogle.com
 
+# Short links, Firebase hosting, Cloud Functions and update downloads
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,web.app
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,cloudfunctions.net
+DOMAIN-SUFFIX,gvt1.com
+
 # Google-owned service IPs are maintained separately using Google's official
 # goog.json minus cloud.json method; do not use broad Google Cloud ranges here.

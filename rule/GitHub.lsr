@@ -35,6 +35,9 @@ DOMAIN,user-images.githubusercontent.com
 DOMAIN,desktop.githubusercontent.com
 DOMAIN,github-cloud.s3.amazonaws.com
 
+# Enterprise Cloud data residency
+DOMAIN-SUFFIX,ghe.com
+
 # Packages and container registry
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN,npm.pkg.github.com

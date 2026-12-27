@@ -1,19 +1,13 @@
 # NAME: CapCut
-# DOMAIN-SUFFIX: 16
-# TOTAL:16
-DOMAIN-SUFFIX,vungle.com
-DOMAIN-SUFFIX,smadex.com
-DOMAIN-SUFFIX,applovin.com
-DOMAIN-SUFFIX,mtgglobals.com
-DOMAIN-SUFFIX,vungle.com
-DOMAIN-SUFFIX,capcutapi.com
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcut-app.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutvod.com
-DOMAIN-SUFFIX,yahoo.com
-DOMAIN-SUFFIX,applovin.com
-DOMAIN-SUFFIX,ibyteimg.com
-DOMAIN-SUFFIX,appsflyersdk.com
-DOMAIN-SUFFIX,pipopay.com
-DOMAIN-SUFFIX,youappi.com
 DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,ibyteimg.com
 DOMAIN-SUFFIX,byteeffecttos-g.com
+DOMAIN-SUFFIX,pipopay.com
+DOMAIN-SUFFIX,pipopayment.com

@@ -20,13 +20,13 @@ DOMAIN-SUFFIX,radar.cloudflare.com
 DOMAIN-SUFFIX,one.dash.cloudflare.com
 
 # Cloudflare DNS
-DOMAIN-SUFFIX,1.1.1.1
+IP-CIDR,1.1.1.1/32,no-resolve
+IP-CIDR,1.0.0.1/32,no-resolve
 DOMAIN-SUFFIX,one.one.one.one
 DOMAIN-SUFFIX,dns.cloudflare.com
 
 # Cloudflare WARP
 DOMAIN-SUFFIX,warp.plus
-DOMAIN-SUFFIX,warp.dev
 
 # Cloudflare Workers & Pages
 DOMAIN-SUFFIX,workers.dev
@@ -34,7 +34,16 @@ DOMAIN-SUFFIX,workers.cloudflare.com
 DOMAIN-SUFFIX,pages.dev
 DOMAIN-SUFFIX,trycloudflare.com
 
+# Cloudflare Tunnel
+DOMAIN-SUFFIX,cfargotunnel.com
+DOMAIN-SUFFIX,argotunnel.com
+DOMAIN-SUFFIX,cftunnel.com
+
+# Cloudflare Gateway DNS
+DOMAIN-SUFFIX,cloudflare-gateway.com
+
 # Cloudflare R2 & Storage
+DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,r2.cloudflarestorage.com
 DOMAIN-SUFFIX,cloudflarestorage.com
 
@@ -44,8 +53,6 @@ DOMAIN-SUFFIX,imagedelivery.net
 
 # Cloudflare Security
 DOMAIN-SUFFIX,cloudflarechallenge.com
-DOMAIN-SUFFIX,turnstile.cloudflare.com
-DOMAIN-SUFFIX,challenge.cloudflare.com
 
 # Cloudflare Speed & Network
 DOMAIN-SUFFIX,speed.cloudflare.com
@@ -69,10 +76,10 @@ IP-CIDR,197.234.240.0/22,no-resolve
 IP-CIDR,198.41.128.0/17,no-resolve
 
 # Cloudflare IPv6
-IP6-CIDR,2400:cb00::/32,no-resolve
-IP6-CIDR,2606:4700::/32,no-resolve
-IP6-CIDR,2803:f800::/32,no-resolve
-IP6-CIDR,2405:b500::/32,no-resolve
-IP6-CIDR,2405:8100::/32,no-resolve
-IP6-CIDR,2a06:98c0::/29,no-resolve
-IP6-CIDR,2c0f:f248::/32,no-resolve
+IP-CIDR6,2400:cb00::/32,no-resolve
+IP-CIDR6,2606:4700::/32,no-resolve
+IP-CIDR6,2803:f800::/32,no-resolve
+IP-CIDR6,2405:b500::/32,no-resolve
+IP-CIDR6,2405:8100::/32,no-resolve
+IP-CIDR6,2a06:98c0::/29,no-resolve
+IP-CIDR6,2c0f:f248::/32,no-resolve

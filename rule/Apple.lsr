@@ -137,6 +137,7 @@ DOMAIN-SUFFIX,school.apple.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple.news
+DOMAIN,apple-relay.fastly-edge.com
 
 # Apple IPv4 network (broad Apple allocation; includes multiple Apple services)
 IP-CIDR,17.0.0.0/8,no-resolve

@@ -27,13 +27,6 @@ DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubefanfest.com
-DOMAIN-SUFFIX,youtubegaming.com
-DOMAIN-SUFFIX,youtubego.com
-DOMAIN-SUFFIX,youtubego.co.id
-DOMAIN-SUFFIX,youtubego.co.in
-DOMAIN-SUFFIX,youtubego.com.br
-DOMAIN-SUFFIX,youtubego.id
-DOMAIN-SUFFIX,youtubego.in
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 
@@ -189,8 +182,6 @@ DOMAIN-SUFFIX,youtube.ug
 DOMAIN-SUFFIX,youtube.uy
 DOMAIN-SUFFIX,youtube.vn
 
-# ===== Keyword =====
-DOMAIN-KEYWORD,youtube
 
 # ===== User-Agent =====
 USER-AGENT,*YouTubeMusic*
