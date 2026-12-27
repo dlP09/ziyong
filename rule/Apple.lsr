@@ -139,7 +139,69 @@ DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple.news
 DOMAIN,apple-relay.fastly-edge.com
 
+# Additional regional storefronts (verified 2026-12-27: resolve to 17.0.0.0/8 or use a/b/c.ns.apple.com)
+DOMAIN-SUFFIX,apple.co.nz
+DOMAIN-SUFFIX,apple.ro
+DOMAIN-SUFFIX,apple.bg
+DOMAIN-SUFFIX,apple.hr
+DOMAIN-SUFFIX,apple.sk
+DOMAIN-SUFFIX,apple.si
+DOMAIN-SUFFIX,apple.lt
+DOMAIN-SUFFIX,apple.lv
+DOMAIN-SUFFIX,apple.ee
+DOMAIN-SUFFIX,apple.is
+DOMAIN-SUFFIX,apple.rs
+DOMAIN-SUFFIX,apple.jo
+DOMAIN-SUFFIX,apple.lk
+DOMAIN-SUFFIX,apple.com.jm
+DOMAIN-SUFFIX,apple.com.tt
+DOMAIN-SUFFIX,apple.bs
+DOMAIN-SUFFIX,apple.com.bo
+DOMAIN-SUFFIX,apple.com.ve
+DOMAIN-SUFFIX,apple.co.ke
+DOMAIN-SUFFIX,apple.mt
+DOMAIN-SUFFIX,apple.by
+DOMAIN-SUFFIX,apple.qa
+DOMAIN-SUFFIX,apple.om
+DOMAIN-SUFFIX,apple.bh
+
+# iCloud China / CDN / school content (Apple nameservers; apzones.com & appleschoolcontent.com per Apple Support 101555)
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apzones.com
+DOMAIN-SUFFIX,apple-icloud.cn
+DOMAIN-SUFFIX,appleicloud.cn
+DOMAIN-SUFFIX,appleschoolcontent.com
+
+# Apple subsidiaries / services on separate domains
+DOMAIN-SUFFIX,claris.com
+DOMAIN-SUFFIX,shazam.com
+
+# Private Cloud Compute / Apple Intelligence relays and associated domains (Apple Support 101555)
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,token.safebrowsing.apple
+DOMAIN,app-site-association.networking.apple
+DOMAIN,appldnld.apple.com.edgesuite.net
+# Note: *.apple.com / *.icloud.com suffixes above already cover the many exact hosts in Apple Support 101555
+# (activation, updates, App Store, iCloud, Siri/Search, MDM, beta, diagnostics, DoH, cert validation).
+
 # Apple IPv4 network (broad Apple allocation; includes multiple Apple services)
+# 17.0.0.0/8 kept: Apple Support 101555 publishes it for firewalls, and RIPEstat AS714 announced
+# prefixes collapse to it plus the non-17 ranges below. AS6185 (Apple CDN) announced prefixes are
+# subsets of the AS714 set, so they add no lines after collapse. Source: RIPEstat announced-prefixes
+# AS714+AS6185, 2026-12-27, collapsed with ipaddress.collapse_addresses.
 IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR,57.102.0.0/15,no-resolve
+IP-CIDR,65.199.22.0/23,no-resolve
+IP-CIDR,139.178.128.0/18,no-resolve
+IP-CIDR,144.178.0.0/18,no-resolve
+
+# Apple IPv6 (RIPEstat AS714+AS6185 collapsed; first three /32s also published in Apple Support 101555)
+IP-CIDR6,2403:300::/32,no-resolve
+IP-CIDR6,2620:0:1b00::/48,no-resolve
+IP-CIDR6,2620:149::/32,no-resolve
+IP-CIDR6,2a01:b740::/32,no-resolve
+IP-CIDR6,2a01:b747::/32,no-resolve
 
 # APNs IPv6 prefixes require ongoing validation; no unsupported ranges included.
+# (APNs traffic falls inside the AS714 IPv6 ranges above.)

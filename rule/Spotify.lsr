@@ -48,3 +48,44 @@ DOMAIN,web-sdk-assets.spotifycdn.com
 DOMAIN,developer-assets.spotifycdn.com
 
 # No Spotify-dedicated IP ranges included: previously listed Fastly ranges are shared CDN space.
+
+# Podcast / creator platforms: Anchor (now Spotify for Creators, feeds still on anchor.fm), Megaphone, Chartable, Podsights
+DOMAIN-SUFFIX,anchor.fm
+DOMAIN-SUFFIX,megaphone.fm
+DOMAIN-SUFFIX,chartable.com
+DOMAIN-SUFFIX,podsights.com
+
+# Spotify-owned brands / creator & advertising sites
+DOMAIN-SUFFIX,spotifyforartists.com
+DOMAIN-SUFFIX,spotifyadvertising.com
+DOMAIN-SUFFIX,spotifyforpodcasters.com
+DOMAIN-SUFFIX,soundtrap.com
+DOMAIN-SUFFIX,soundbetter.com
+DOMAIN-SUFFIX,gimletmedia.com
+DOMAIN-SUFFIX,parcast.com
+DOMAIN-SUFFIX,theringer.com
+DOMAIN-SUFFIX,findaway.com
+
+# Regional Spotify domains (verified 2026-12-27: resolve to the same Spotify web front-end addresses)
+DOMAIN-SUFFIX,spotify.com.br
+DOMAIN-SUFFIX,spotify.co.uk
+DOMAIN-SUFFIX,spotify.de
+DOMAIN-SUFFIX,spotify.fr
+DOMAIN-SUFFIX,spotify.es
+DOMAIN-SUFFIX,spotify.it
+DOMAIN-SUFFIX,spotify.nl
+DOMAIN-SUFFIX,spotify.se
+DOMAIN-SUFFIX,spotify.pl
+DOMAIN-SUFFIX,spotify.com.au
+DOMAIN-SUFFIX,spotify.ca
+DOMAIN-SUFFIX,spotify.co.jp
+DOMAIN-SUFFIX,spotify.in
+DOMAIN-SUFFIX,spotify.com.ar
+
+# Additional CDN hostname patterns on shared Akamai/Fastly space (exact Spotify hostnames only)
+DOMAIN-KEYWORD,ak-spotify-com.akamaized.net
+
+# IP note (2026-12-27): Spotify's AS8403 (Spotify AB) and AS43650 announce no prefixes in RIPEstat
+# (AS8403 not visible in the global routing table since 2020), so there are no Spotify-owned IP ranges
+# to list. Audio/image delivery runs on shared Akamai/Fastly/AWS/Cloudflare CDN space; dumping those
+# ASNs would route unrelated services as Spotify, so IP rules are intentionally omitted.

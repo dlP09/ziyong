@@ -29,4 +29,43 @@ DOMAIN-SUFFIX,developer.amap.com
 DOMAIN-SUFFIX,console.amap.com
 DOMAIN-SUFFIX,api.amap.com
 
-# No dedicated IP ranges added: no reliable exclusive ranges confirmed.
+# Additional verified domains / tile & mobile endpoints (DNS-checked 2026-12-27)
+DOMAIN-SUFFIX,amap.cn
+DOMAIN-SUFFIX,amap.net
+DOMAIN-SUFFIX,autonavi.net
+DOMAIN-SUFFIX,mapabc.com
+DOMAIN-SUFFIX,a.amap.com
+DOMAIN-SUFFIX,m.amap.com
+DOMAIN-SUFFIX,m5.amap.com
+DOMAIN-SUFFIX,s.amap.com
+DOMAIN-SUFFIX,is.autonavi.com
+DOMAIN-SUFFIX,webrd01.is.autonavi.com
+DOMAIN-SUFFIX,webrd02.is.autonavi.com
+DOMAIN-SUFFIX,webrd03.is.autonavi.com
+DOMAIN-SUFFIX,webrd04.is.autonavi.com
+DOMAIN-SUFFIX,webst01.is.autonavi.com
+DOMAIN-SUFFIX,webst02.is.autonavi.com
+DOMAIN-SUFFIX,webst03.is.autonavi.com
+DOMAIN-SUFFIX,webst04.is.autonavi.com
+DOMAIN-SUFFIX,wprd01.is.autonavi.com
+DOMAIN-SUFFIX,wprd02.is.autonavi.com
+DOMAIN-SUFFIX,wprd03.is.autonavi.com
+DOMAIN-SUFFIX,wprd04.is.autonavi.com
+USER-AGENT,AMAP
+
+# IP ranges: GaoDe/AutoNavi has no own ASN; service runs on Alibaba
+# AS45102/AS37963 (shared mega-cloud, NOT dumped wholesale). Below are only
+# the smaller announced prefixes (v4 >= /20, v6 >= /36) that verifiably
+# contained core amap.com/autonavi.com/gaode.com hosts at check time
+# (Cloudflare DoH + RIPEstat network-info, 2026-12-27). They are Alibaba
+# ranges and may also serve other Alibaba tenants. Larger aggregates
+# containing GaoDe hosts (e.g. 47.92.0.0/15, 101.201.0.0/16, 106.11.0.0/19,
+# 2408:4001::/33, 240b:4000::/33) and Alibaba-CDN tile prefixes are omitted.
+IP-CIDR,47.246.108.0/22,no-resolve
+IP-CIDR,47.246.160.0/20,no-resolve
+IP-CIDR,59.82.8.0/22,no-resolve
+IP-CIDR,59.82.112.0/20,no-resolve
+IP-CIDR,59.82.132.0/22,no-resolve
+IP-CIDR,203.119.168.0/22,no-resolve
+IP-CIDR6,2401:b180:6000::/37,no-resolve
+IP-CIDR6,2401:b180:7000::/37,no-resolve

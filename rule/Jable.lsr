@@ -16,3 +16,13 @@ DOMAIN-SUFFIX,en.fs1.app
 DOMAIN-SUFFIX,jp.fs1.app
 DOMAIN-SUFFIX,assets.fs1.app
 DOMAIN-SUFFIX,assets.0505l.com
+
+# Mirror-catching keyword (mirrors rotate; also matches lookalike domains)
+DOMAIN-KEYWORD,jable
+
+# IP ranges: none added. jable.tv / fs1.app / mushroomtrack.com / cdnlab.live
+# sit behind Cloudflare AS13335 (shared CDN; same Cloudflare NS pair
+# dina/simon.ns.cloudflare.com), jable.site resolves to Hetzner AS24940
+# shared hosting, assets.0505l.com to AS35908 shared hosting. No dedicated
+# Jable ASN or verifiably exclusive prefix exists, so IP-CIDR rules would
+# capture unrelated sites. Checked via DoH + RIPEstat 2026-12-27.

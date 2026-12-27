@@ -47,4 +47,45 @@ DOMAIN-SUFFIX,t.bilibili.com
 # Mainland .cn endpoints
 DOMAIN-SUFFIX,bilibili.cn
 
-# No dedicated global IP ranges added: shared CDN/PCDN/cloud ranges are excluded.
+# Additional verified domains (RDAP/NS/DNS-checked 2026-12-27)
+DOMAIN-SUFFIX,bilibili.net
+DOMAIN-SUFFIX,bilibili.co.id
+DOMAIN-SUFFIX,bili.tv
+DOMAIN-SUFFIX,acg.tv
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,bilicomic.com
+DOMAIN-SUFFIX,bilicomics.com
+DOMAIN-SUFFIX,bilibilipay.com
+DOMAIN-SUFFIX,bilibilipay.cn
+DOMAIN-SUFFIX,bilibiligame.cn
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,bilivideo.net
+DOMAIN-SUFFIX,bilicdn1.com
+DOMAIN-SUFFIX,bilicdn2.com
+DOMAIN-SUFFIX,bilicdn3.com
+DOMAIN-SUFFIX,bilicdn4.com
+DOMAIN-SUFFIX,bilicdn5.com
+DOMAIN-SUFFIX,bstarstatic.com
+DOMAIN-SUFFIX,anitama.cn
+DOMAIN-SUFFIX,anitama.net
+DOMAIN-SUFFIX,manga.bilibili.com
+DOMAIN-SUFFIX,game.bilibili.com
+DOMAIN-SUFFIX,mall.bilibili.com
+DOMAIN-SUFFIX,show.bilibili.com
+DOMAIN-SUFFIX,pay.bilibili.com
+DOMAIN-SUFFIX,music.bilibili.com
+DOMAIN-SUFFIX,comic.bilibili.com
+DOMAIN-SUFFIX,link.bilibili.com
+DOMAIN-SUFFIX,message.bilibili.com
+USER-AGENT,Bilibili
+
+# IP ranges: Bilibili's own ASNs (RIPEstat, 2026-12-27).
+# AS140633 BILIBILI HK LIMITED announces 103.151.150.0/23;
+# 2001:df3:c680::/48 is its APNIC allocation (not announced in RIS at check time).
+# AS140943 Shanghai Bilibili Technology Co., Ltd. allocations
+# 103.153.160.0/23 and 2001:df4:4d80::/48 (not announced in RIS at check time).
+# Most Bilibili traffic is served via third-party CDN/PCDN (shared ranges excluded).
+IP-CIDR,103.151.150.0/23,no-resolve
+IP-CIDR,103.153.160.0/23,no-resolve
+IP-CIDR6,2001:df3:c680::/48,no-resolve
+IP-CIDR6,2001:df4:4d80::/48,no-resolve

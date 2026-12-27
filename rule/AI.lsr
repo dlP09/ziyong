@@ -6,12 +6,15 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,chat.com
 
 # Anthropic / Claude
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
 
 # Google AI / Gemini (Google domains are also covered by Google.lsr)
 DOMAIN,gemini.google.com
@@ -26,10 +29,26 @@ DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,ai.google
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,deepmind.com
+# Google Cloud AI API hosts (specific hosts only; googleapis.com is shared)
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,documentai.googleapis.com
+DOMAIN,speech.googleapis.com
+DOMAIN,texttospeech.googleapis.com
+DOMAIN,translation.googleapis.com
+DOMAIN,vision.googleapis.com
+DOMAIN,language.googleapis.com
+DOMAIN,videointelligence.googleapis.com
 
 # Microsoft Copilot
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,microsoft.ai
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,edgeservices.bing.com
 
 # Perplexity, xAI and Muse
 DOMAIN-SUFFIX,muse.ai
@@ -38,6 +57,13 @@ DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,duck.ai
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,replika.com
+DOMAIN-SUFFIX,janitorai.com
+DOMAIN,leo.brave.com
+DOMAIN,nova.amazon.com
 
 # Multi-model assistants and model platforms
 DOMAIN-SUFFIX,poe.com
@@ -53,6 +79,22 @@ DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
 DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,groqcloud.com
+DOMAIN-SUFFIX,ai21.com
+DOMAIN-SUFFIX,aleph-alpha.com
+DOMAIN-SUFFIX,inflection.ai
+DOMAIN-SUFFIX,pi.ai
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,exa.ai
+DOMAIN-SUFFIX,tavily.com
+DOMAIN-SUFFIX,langchain.com
+DOMAIN-SUFFIX,llamaindex.ai
+DOMAIN-SUFFIX,pinecone.io
+DOMAIN-SUFFIX,weaviate.io
+DOMAIN-SUFFIX,trychroma.com
 
 # Image, video and creative AI
 DOMAIN-SUFFIX,midjourney.com
@@ -68,6 +110,13 @@ DOMAIN-SUFFIX,luma.ai
 DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,heygen.com
 DOMAIN-SUFFIX,synthesia.io
+DOMAIN-SUFFIX,blackforestlabs.ai
+DOMAIN-SUFFIX,pixverse.ai
+DOMAIN-SUFFIX,viggle.ai
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,recraft.ai
+DOMAIN-SUFFIX,d-id.com
+DOMAIN-SUFFIX,descript.com
 
 # Audio and voice AI
 DOMAIN-SUFFIX,suno.com
@@ -78,6 +127,11 @@ DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,murf.ai
 DOMAIN-SUFFIX,deepgram.com
 DOMAIN-SUFFIX,assemblyai.com
+DOMAIN-SUFFIX,riffusion.com
+DOMAIN-SUFFIX,play.ht
+DOMAIN-SUFFIX,resemble.ai
+DOMAIN-SUFFIX,cartesia.ai
+DOMAIN-SUFFIX,hume.ai
 
 # AI coding, agents and productivity
 DOMAIN-SUFFIX,cursor.com
@@ -101,6 +155,22 @@ DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,quillbot.com
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,tabnine.com
+DOMAIN-SUFFIX,sourcegraph.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN-SUFFIX,manus.ai
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,copy.ai
+DOMAIN-SUFFIX,writesonic.com
+DOMAIN-SUFFIX,otter.ai
+DOMAIN-SUFFIX,fireflies.ai
+DOMAIN-SUFFIX,granola.ai
+DOMAIN-SUFFIX,mem.ai
+DOMAIN-SUFFIX,glean.com
+DOMAIN-SUFFIX,harvey.ai
 
 # Research and specialist AI
 DOMAIN-SUFFIX,consensus.app
@@ -109,5 +179,83 @@ DOMAIN-SUFFIX,scite.ai
 DOMAIN-SUFFIX,canva.com
 DOMAIN-SUFFIX,photoroom.com
 DOMAIN-SUFFIX,magnific.ai
+DOMAIN-SUFFIX,semanticscholar.org
+DOMAIN-SUFFIX,researchrabbit.ai
+DOMAIN-SUFFIX,litmaps.com
 
-# No verified dedicated global IP ranges; avoid shared cloud/CDN prefixes.
+# Chinese / global model labs and assistants
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN,tongyi.aliyun.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,z.ai
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,zhipuai.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN,yiyan.baidu.com
+DOMAIN,hunyuan.tencent.com
+DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,stepfun.ai
+DOMAIN-SUFFIX,klingai.com
+DOMAIN-SUFFIX,kling.ai
+
+# Dedicated IP ranges: only prefixes announced by the service's own ASN
+# (RIPEstat announced-prefixes, checked 2026-12-27, collapsed). Most AI
+# frontends sit on shared cloud/CDN, so domains above remain primary;
+# these own-ASN ranges are largely egress/compute. No AWS/Azure/GCP ranges.
+# Meta AI domains (meta.ai/meta.com) deliberately live in MetaAI.lsr, not here.
+
+# AS401518 (OpenAI) IPv4
+IP-CIDR,48.101.196.0/22,no-resolve
+IP-CIDR,48.101.200.0/22,no-resolve
+IP-CIDR,48.101.204.0/23,no-resolve
+IP-CIDR,199.47.142.0/23,no-resolve
+
+# AS232 (OpenAI) IPv4
+IP-CIDR,48.100.128.0/19,no-resolve
+IP-CIDR,48.100.255.0/24,no-resolve
+# AS232 (OpenAI) IPv6
+IP-CIDR6,2604:f24:8001::/48,no-resolve
+
+# AS399358 (Anthropic) IPv4
+IP-CIDR,160.79.104.0/23,no-resolve
+# AS399358 (Anthropic) IPv6
+IP-CIDR6,2607:6bc0::/48,no-resolve
+IP-CIDR6,2607:6bc0:11::/48,no-resolve
+
+# AS60808 (Anthropic) IPv4
+IP-CIDR,209.249.57.0/24,no-resolve
+
+# AS400297 (xAI) IPv4
+IP-CIDR,31.207.0.0/24,no-resolve
+
+# AS209952 (Mistral Compute) IPv4
+IP-CIDR,45.151.90.0/24,no-resolve
+IP-CIDR,91.213.185.0/24,no-resolve
+IP-CIDR,150.251.80.0/23,no-resolve
+IP-CIDR,150.251.84.0/22,no-resolve
+# AS209952 (Mistral Compute) IPv6
+IP-CIDR6,2a06:2c87:ff00::/40,no-resolve
+
+# AS217842 (Hugging Face) IPv4
+IP-CIDR,146.94.244.0/24,no-resolve
+IP-CIDR,146.94.246.0/24,no-resolve
+IP-CIDR,146.94.248.0/24,no-resolve
+
+# AS40214 (Groq) IPv4
+IP-CIDR,124.197.0.0/20,no-resolve
+IP-CIDR,185.111.200.0/22,no-resolve
+# AS40214 (Groq) IPv6
+IP-CIDR6,2607:ee40::/32,no-resolve

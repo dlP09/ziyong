@@ -1,37 +1,80 @@
 
 # ======================================
-# Loon LAN - Ultimate Core
-# IPv4 / IPv6 / Local Domain
+# Loon LAN - Comprehensive
+# Private / loopback / link-local / CGNAT / multicast /
+# IANA special-purpose ranges / local domains
 # Policy: DIRECT
+# Sources: IANA IPv4/IPv6 Special-Purpose Address Registries,
+# RFC1918, RFC3927, RFC4193, RFC4291, RFC6598, RFC8375
 # ======================================
 
-# ---------- IPv4 Private ----------
+# ---------- IPv4 Private (RFC1918) ----------
 IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 
-# ---------- IPv4 Loopback ----------
+# ---------- IPv4 Loopback & "this network" ----------
 IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+IP-CIDR,0.0.0.0/8,DIRECT,no-resolve
 
-# ---------- IPv4 Link Local ----------
+# ---------- IPv4 Link Local (RFC3927) ----------
 IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
 
-# ---------- IPv6 Loopback ----------
-IP-CIDR6,::1/128,DIRECT,no-resolve
+# ---------- IPv4 CGNAT / Shared Address Space (RFC6598, incl. Tailscale) ----------
+IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
 
-# ---------- IPv6 Unique Local ----------
+# ---------- IPv4 IETF Special-Purpose ----------
+# IETF Protocol Assignments (incl. NAT64/DNS64 well-known 192.0.0.170/171)
+IP-CIDR,192.0.0.0/24,DIRECT,no-resolve
+# 6to4 Relay Anycast (deprecated)
+IP-CIDR,192.88.99.0/24,DIRECT,no-resolve
+# Benchmarking (RFC2544); note: some fake-IP pools also use this range
+IP-CIDR,198.18.0.0/15,DIRECT,no-resolve
+# Documentation TEST-NET-1/2/3 (never routed on the public Internet)
+IP-CIDR,192.0.2.0/24,DIRECT,no-resolve
+IP-CIDR,198.51.100.0/24,DIRECT,no-resolve
+IP-CIDR,203.0.113.0/24,DIRECT,no-resolve
+# Reserved for future use (includes limited broadcast 255.255.255.255)
+IP-CIDR,240.0.0.0/4,DIRECT,no-resolve
+
+# ---------- IPv4 Multicast ----------
+IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+
+# ---------- IPv6 Loopback & Unspecified ----------
+IP-CIDR6,::1/128,DIRECT,no-resolve
+IP-CIDR6,::/128,DIRECT,no-resolve
+
+# ---------- IPv6 Unique Local (RFC4193) ----------
 IP-CIDR6,fc00::/7,DIRECT,no-resolve
 
 # ---------- IPv6 Link Local ----------
 IP-CIDR6,fe80::/10,DIRECT,no-resolve
 
-# ---------- CGNAT / Shared Address Space (incl. Tailscale) ----------
-IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+# ---------- IPv6 Site Local (deprecated) ----------
+IP-CIDR6,fec0::/10,DIRECT,no-resolve
 
-# ---------- Multicast & Broadcast ----------
-IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+# ---------- IPv6 Multicast ----------
 IP-CIDR6,ff00::/8,DIRECT,no-resolve
-IP-CIDR,255.255.255.255/32,DIRECT,no-resolve
+
+# ---------- IPv6 IETF Special-Purpose ----------
+# NAT64 well-known prefix / local-use NAT64
+IP-CIDR6,64:ff9b::/96,DIRECT,no-resolve
+IP-CIDR6,64:ff9b:1::/48,DIRECT,no-resolve
+# Discard-Only
+IP-CIDR6,100::/64,DIRECT,no-resolve
+# Teredo
+IP-CIDR6,2001::/32,DIRECT,no-resolve
+# Benchmarking
+IP-CIDR6,2001:2::/48,DIRECT,no-resolve
+# Documentation
+IP-CIDR6,2001:db8::/32,DIRECT,no-resolve
+# ORCHID / ORCHIDv2
+IP-CIDR6,2001:10::/28,DIRECT,no-resolve
+IP-CIDR6,2001:20::/28,DIRECT,no-resolve
+# 6to4
+IP-CIDR6,2002::/16,DIRECT,no-resolve
+# SRv6 SIDs
+IP-CIDR6,5f00::/16,DIRECT,no-resolve
 
 # ---------- Local Domains ----------
 DOMAIN-SUFFIX,localhost,DIRECT
@@ -41,6 +84,19 @@ DOMAIN-SUFFIX,home,DIRECT
 DOMAIN-SUFFIX,home.arpa,DIRECT
 DOMAIN-SUFFIX,internal,DIRECT
 DOMAIN-SUFFIX,localdomain,DIRECT
+DOMAIN-SUFFIX,corp,DIRECT
+DOMAIN-SUFFIX,intranet,DIRECT
+DOMAIN-SUFFIX,private,DIRECT
+DOMAIN-SUFFIX,mshome.net,DIRECT
+
+# ---------- Router / Gateway Admin Domains (resolve locally) ----------
+DOMAIN-SUFFIX,fritz.box,DIRECT
+DOMAIN-SUFFIX,speedport.ip,DIRECT
+DOMAIN-SUFFIX,routerlogin.net,DIRECT
+DOMAIN-SUFFIX,routerlogin.com,DIRECT
+DOMAIN-SUFFIX,tplinkwifi.net,DIRECT
+DOMAIN-SUFFIX,miwifi.com,DIRECT
+DOMAIN-SUFFIX,asusrouter.com,DIRECT
 
 # ---------- Local Device Discovery ----------
 DOMAIN,ip6-localhost,DIRECT
