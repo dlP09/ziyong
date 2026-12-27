@@ -34,3 +34,5 @@ Loon 分流规则集（rule/*.lsr），由 Kai 维护：域名全面覆盖，IP 
 15. Google（IP 段覆蓋面大，靠後）
 16. Cloudflare（官方 IP 段匹配一切 CF 託管站點，必須靠後、FINAL 之前）
 17. FINAL（兜底）
+
+順序依據 Loon 官方文檔（nsloon.app/docs/Rule）：域名規則先匹配，未命中才解析 DNS 匹配 IP 規則；同類規則按配置順序，越靠前優先級越高；規則來源優先級為本地規則 > 插件規則 > 訂閱規則；全部未命中才用 FINAL。因此 LAN 和直連規則排最上面，FINAL 排最下面。
