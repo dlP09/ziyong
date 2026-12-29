@@ -44,8 +44,10 @@ resource-parser = https://github.com/sub-store-org/Sub-Store/releases/latest/dow
 
 #geoip
 geoip-url = https://github.com/Masaiki/GeoIP2-CN/raw/release/Country.mmdb
+
 #ASN
 ipasn-url = https://raw.githubusercontent.com/P3TERX/GeoLite.mmdb/download/GeoLite2-ASN.mmdb
+
 #跳过某个域名或者IP段
 skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlynatics.com,*.ccb.com,*.abchina.com,*.abchina.com.cn
 
@@ -60,11 +62,7 @@ doh-server = https://doh.onedns.net/dns-query
 
 #节点远程订阅
 [Remote Proxy]
-新加坡 = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,parser-plugin=2eb01865a133eec1446a229033c416a2
-自建 = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=false,flexible-sni=false,parser-plugin=2eb01865a133eec1446a229033c416a2
-cfoo = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=false,flexible-sni=false,parser-plugin=fbdb76a56495f8af4d0a5b5c3a253dce
 
-云洞 = https://example.com/your-subscription,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false,parser-plugin=fbdb76a56495f8af4d0a5b5c3a253dce
 
 [Remote Filter]
 全球家寬 = NameRegex, FilterKey = "家宽"
@@ -149,64 +147,34 @@ dlinping.cn = ip-mode:prefer-v6
 [Plugin]
 https://github.com/VirgilClyne/GetSomeFries/raw/main/plugin/HTTPDNS.Block.plugin, enabled=false
 https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, enabled=false
-
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, enabled=true
-https://raw.githubusercontent.com/dlP09/ziyong/main/plugin/hgdj.plugin, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/hongguoduanju.png, enabled=true
-
 https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=美国手动策略, enabled=true
-https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.plugin, tag=京東, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/jingdong(2).png, enabled=true
+https://raw.githubusercontent.com/dlP09/ziyong/main/plugin/hgdj.plugin, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/hongguoduanju.png, enabled=truehttps://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.plugin, tag=京東, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/jingdong(2).png, enabled=true
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/ChinaUnicomAds.conf/_end_/ChinaUnicomAds.sgmodule?type=qx-rewrite&n=%E4%B8%AD%E5%9B%BD%E8%81%94%E9%80%9A%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/liantong(0).png, enabled=true
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/WeiboAds.conf/_end_/WeiboAds.sgmodule?type=qx-rewrite&n=%E5%BE%AE%E5%8D%9A%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BE%AE%E5%8D%9A%E5%8F%8A%E8%BD%BB%E4%BA%AB%E7%89%88%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/weibo(1).png, enabled=true
-
-
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/TxvideoAD.snippet/_end_/TxvideoAD.sgmodule?type=qx-rewrite&n=%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91%E5%8E%BB%E5%B9%BF%E5%91%8A%40ZenmoFeiShi+%E5%8E%BB%E9%99%A4%E5%B9%BF%E5%91%8A&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ZenmoFeiShi, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/tengxunshipin.png, enabled=true
-
 http://script.hub/file/_start_/https://ddgksf2013.top/scripts/missav.ads.js/_end_/missav.ads.sgmodule?type=qx-rewrite&n=MissAV%E7%BD%91%E9%A1%B5%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%87%80%E5%8C%96%E7%BD%91%E9%A1%B5&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, enabled=true
-
 https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/YouTube.lpx, enabled=true
-
 https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/spotify(1).png, enabled=true
-
 https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin, enabled=true
-
 https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.plugin, enabled=true
-
 https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin, enabled=true
-
 https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, policy=bilibili, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/bilibili.png, enabled=true
-
 https://gist.githubusercontent.com/VirgilClyne/862db28df04be7523476d10b61b128f2/raw/iRingo.WeatherKit.dev.plugin, enabled=true
-
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/QiShuiMusicAds.conf/_end_/QiShuiMusicAds.sgmodule?type=qx-rewrite&n=%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, enabled=true
-
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MT.snippet/_end_/MT.sgmodule?type=qx-rewrite&n=%E7%BE%8E%E5%9B%A2%E5%8E%BB%E5%B9%BF%E5%91%8A%40ZenmoFeiShi+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ZenmoFeiShi, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/meituan(1).png, enabled=true
-
 https://raw.githubusercontent.com/Tag36/Surge/refs/heads/main/cmcc.sgmodule, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/yidong(1).png, enabled=true
-
 https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx, tag=爱奇艺, enabled=true
-
 https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx, tag=阿里云盘, enabled=true
-
 https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoGlobal/TaobaoGlobal.plugin, tag=淘宝, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobao.png, enabled=true
-
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/AmapAds.conf/_end_/AmapAds.sgmodule?type=qx-rewrite&n=%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, enabled=true
-
 https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/PDDPure.plugin, img-url=https://gitlab.com/lodepuly/iconlibrary/-/raw/main/App_icon/120px/PinDuoDuo.png, enabled=true
-
-
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf/_end_/GoofishAds.sgmodule?type=qx-rewrite&n=%E9%97%B2%E9%B1%BC%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://gitlab.com/lodepuly/iconlibrary/-/raw/main/App_icon/120px/FleaMarket.png, enabled=true
-
-
 https://kelee.one/Tool/Loon/Lpx/2bulu_remove_ads.lpx, enabled=true
-
 http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/Html/General.conf/_end_/General.sgmodule?type=qx-rewrite&n=Google%E9%87%8D%E5%AE%9A%E5%90%91%E5%8A%9F%E8%83%BD%E5%A2%9E%E5%BC%BA%40DivineEngine+%E5%B0%86.cn%E9%87%8D%E5%AE%9A%E5%90%91%E8%87%B3.com&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=DivineEngine, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/google(1).png, enabled=true
-
 https://raw.githubusercontent.com/Roddy-D/Loon_plugins/refs/heads/main/plugin/nodetcpcheck.lpx, policy=美国手动策略, enabled=true
-
 https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=美国手动策略, enabled=true
 https://raw.githubusercontent.com/mc2u/Loon/refs/heads/main/Plugins/loon_resource_parser.lpx, enabled=true
-
-
 https://ddgksf2013.top/module/ScriptHub.Loon.plugin, policy=香港自动策略, enabled=true
 
 [Mitm]
