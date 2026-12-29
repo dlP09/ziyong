@@ -1,0 +1,44 @@
+#!name = 红果短剧广告拦截
+#!desc = 拦截红果短剧及字节系相关广告请求，同时直连内容服务器避免加载异常。由 Kai 维护（2026-12-29 修订：收窄 zijieapi 整域拦截，补广告视频/素材域与穿山甲备用域）
+#!system = iOS,iPadOS
+#!loon_version = 3.5.0(975)
+#!tag = 去广告
+#!homepage = https://github.com/dlP09/ziyong
+
+[Rule]
+# 红果核心广告拦截
+DOMAIN-SUFFIX,hongguoapp.com,REJECT
+DOMAIN-SUFFIX,hongguosdk.com,REJECT
+
+# 穿山甲 / Pangle 广告 SDK（关键词覆盖主域与 toutiao-b、toutiao1~5 等备用域）
+DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,ad.pangle.cn,REJECT
+DOMAIN-KEYWORD,ad-union-sdk,REJECT
+
+# 广告决策接口（只拦 ads*-normal 子域，不封 zijieapi.com 主域）
+DOMAIN-KEYWORD,ads0-normal,REJECT
+DOMAIN-KEYWORD,ads1-normal,REJECT
+DOMAIN-KEYWORD,ads2-normal,REJECT
+DOMAIN-KEYWORD,ads3-normal,REJECT
+DOMAIN-KEYWORD,ads4-normal,REJECT
+DOMAIN-KEYWORD,ads5-normal,REJECT
+DOMAIN-KEYWORD,ads6-normal,REJECT
+DOMAIN-KEYWORD,ads7-normal,REJECT
+DOMAIN-KEYWORD,ads8-normal,REJECT
+DOMAIN-KEYWORD,ads9-normal,REJECT
+
+# 广告视频本体与素材（正片 reading-video.qznovelvod.com 不受影响）
+DOMAIN-KEYWORD,-ad.qznovelvod.com,REJECT
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT
+
+# 广告落地页跳转
+DOMAIN,zlink.ugsdk.cn,REJECT
+DOMAIN,ad.toutiao.com,REJECT
+
+# 红果内容直连（避免加载异常）
+DOMAIN-SUFFIX,hongguo.com,DIRECT
+DOMAIN-SUFFIX,hongguo.douyin.com,DIRECT
