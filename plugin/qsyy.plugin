@@ -1,0 +1,43 @@
+#!name = 汽水音乐广告拦截
+#!desc = 拦截汽水音乐开屏/插播/音频广告。2026-12-31 实机抓包验证：广告决策 ads5-normal-hl/gl2.zijieapi.com、音频广告 imp.voiceads.cn、开屏素材预取 p3-developer.bytemaimg.com。注意：看广告领免费时长可能失效。由 Kai 维护
+#!system = iOS,iPadOS
+#!loon_version = 3.5.0(975)
+#!tag = 去广告
+#!homepage = https://github.com/dlP09/ziyong
+
+[Rule]
+# 广告决策接口（只拦 ads*-normal 子域，不封 zijieapi.com 主域；实测 ads5-normal-hl/gl2）
+DOMAIN-KEYWORD,ads0-normal,REJECT
+DOMAIN-KEYWORD,ads1-normal,REJECT
+DOMAIN-KEYWORD,ads2-normal,REJECT
+DOMAIN-KEYWORD,ads3-normal,REJECT
+DOMAIN-KEYWORD,ads4-normal,REJECT
+DOMAIN-KEYWORD,ads5-normal,REJECT
+DOMAIN-KEYWORD,ads6-normal,REJECT
+DOMAIN-KEYWORD,ads7-normal,REJECT
+DOMAIN-KEYWORD,ads8-normal,REJECT
+DOMAIN-KEYWORD,ads9-normal,REJECT
+
+# 音频广告投放/曝光上報（实测 imp.voiceads.cn）
+DOMAIN-SUFFIX,voiceads.cn,REJECT
+
+# 开屏广告素材预取（实测 p3-developer.bytemaimg.com；只拦 developer 子域，不封 bytemaimg 图片 CDN）
+DOMAIN-KEYWORD,-developer.bytemaimg.com,REJECT
+
+# 穿山甲 / Pangle 广告 SDK（关键词覆盖主域与 toutiao-b、toutiao1~5 等备用域）
+DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,ad.pangle.cn,REJECT
+DOMAIN-KEYWORD,ad-union-sdk,REJECT
+
+# 广告素材签名域与落地页跳转
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT
+DOMAIN,zlink.ugsdk.cn,REJECT
+DOMAIN,ad.toutiao.com,REJECT
+
+# 汽水音乐内容直连（歌曲本体 douyinvod 不能拦）
+DOMAIN-SUFFIX,qishui.com,DIRECT
+DOMAIN-SUFFIX,douyinvod.com,DIRECT
